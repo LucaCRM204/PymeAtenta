@@ -357,6 +357,7 @@ input[type=range]{width:100%;accent-color:#ff4f00;min-height:32px}
 .flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:26px}
 .flow div{border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:12px 10px;font-size:14px;text-align:center}
 .flow div:last-child{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+footer .legal{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:14.5px}footer .legal a{color:inherit;opacity:.85}
 .pbox{border:2px solid var(--ink);border-radius:20px;padding:clamp(20px,3vw,32px);background:var(--bg)}
 .pbox .from{font-size:15px;font-weight:600;color:var(--mute);margin-bottom:6px;text-transform:uppercase;letter-spacing:.06em}
 .pbox .amt{font-size:clamp(40px,5vw,56px);font-weight:600;letter-spacing:-.03em;line-height:1;white-space:nowrap}
@@ -491,7 +492,7 @@ footer details p{max-width:70ch;margin-top:4px}
 </style>
 <footer class="band"><div class="wrap">
   <p>PymeAtenta · Buenos Aires, Argentina · Atendemos todo el país</p>
-  <details><summary>Política de privacidad</summary><p>Usamos los datos que nos dejás solo para responder tu consulta y coordinar el diagnóstico. No los compartimos con terceros. Podés pedir que los borremos escribiéndonos por WhatsApp, según la Ley 25.326 de Protección de Datos Personales.</p></details>
+  <p class="legal"><a href="/privacidad.html">Política de privacidad</a><a href="/terminos.html">Términos y condiciones</a><a href="/eliminar-datos.html">Eliminar mis datos</a></p>
 </div></footer>
 <a class="fab js-wa" data-msg="Hola, quiero info de PymeAtenta" href="#contacto" aria-label="Escribinos por WhatsApp">
   <svg width="26" height="26" viewBox="0 0 30 30" aria-hidden="true"><path d="M5 7h20v13H13l-6 5v-5H5z" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/><circle cx="11" cy="13.5" r="1.6" fill="#fff"/><circle cx="15" cy="13.5" r="1.6" fill="#fff"/><circle cx="19" cy="13.5" r="1.6" fill="#fff"/></svg>
