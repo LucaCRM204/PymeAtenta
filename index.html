@@ -228,36 +228,39 @@ input[type=range]{width:100%;accent-color:#ff4f00;min-height:32px}
 .card p{color:var(--mute);font-size:15.5px}
 .price{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-size:15px;display:flex;flex-wrap:wrap;gap:4px 14px}
 .price b{font-size:17px;white-space:nowrap}.price span{white-space:nowrap;color:var(--mute)}
+.price em{flex-basis:100%;font-style:normal;font-size:14px;font-weight:600;color:var(--acc-ink)}
+.xp{margin-top:14px;display:inline-block;padding:10px 14px;border-radius:12px;background:color-mix(in srgb,var(--acc) 12%,transparent);font-size:15.5px;max-width:70ch}
 @media(max-width:960px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.svc{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="servicios"><div class="wrap">
   <h2>Servicios y precios</h2>
   <p class="lead" style="margin-top:12px">Precios finales, con factura. Un setup único para armarlo y un abono mensual que incluye hosting, soporte y mejoras.</p>
+  <p class="xp"><b>¿Lo necesitás ya?</b> Con la entrega express lo tenés en la mitad del tiempo, con un recargo del 40% sobre el setup. Cupos limitados por mes.</p>
   <div class="svc">
     <article class="card">
       <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M5 7h20v13H13l-6 5v-5H5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="11" cy="13.5" r="1.6" fill="#ff4f00"/><circle cx="15" cy="13.5" r="1.6" fill="#ff4f00"/><circle cx="19" cy="13.5" r="1.6" fill="#ff4f00"/></svg>
       <h3>Bot de WhatsApp con IA</h3>
       <p>Atiende las 24 horas con la información de tu negocio, responde precios y dudas, toma los datos, califica y te pasa el cliente cuando está listo.</p>
-      <div class="price"><b>$390.000</b><span>+ $120.000/mes</span><span>7 días</span></div>
+      <div class="price"><b>$390.000</b><span>+ $120.000/mes</span><span>7 días</span><em>Express 72 h: +$160.000</em></div>
     </article>
     <article class="card">
       <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="4" y="5" width="22" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 11h22M11 11v14" stroke="currentColor" stroke-width="2"/><rect x="14" y="15" width="8" height="3" rx="1.5" fill="#ff4f00"/></svg>
       <h3>CRM a medida</h3>
       <p>Todos los leads de Meta, tu web y WhatsApp en un lugar. Se reparten solos entre tus vendedores, con recordatorios de seguimiento y un tablero para ver todo.</p>
-      <div class="price"><b>$850.000</b><span>+ $160.000/mes</span><span>15 días</span></div>
+      <div class="price"><b>$850.000</b><span>+ $160.000/mes</span><span>15 días</span><em>Express 7 días: +$340.000</em></div>
     </article>
     <article class="card">
       <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="4" y="5" width="22" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 11h14M8 15h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="8" y="19" width="8" height="3" rx="1.5" fill="#ff4f00"/></svg>
       <h3>Página web que vende</h3>
       <p>Una página pensada para convertir: botón de WhatsApp, formulario conectado a tu CRM, píxel de Meta y dominio propio.</p>
-      <div class="price"><b>$290.000</b><span>+ $25.000/mes</span><span>5 días</span></div>
+      <div class="price"><b>$290.000</b><span>+ $25.000/mes</span><span>5 días</span><em>Express 48 h: +$120.000</em></div>
     </article>
     <article class="card">
       <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="9" cy="9" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="21" cy="21" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 9h5a3 3 0 0 1 3 3v5" fill="none" stroke="#ff4f00" stroke-width="2"/></svg>
       <h3>Automatizaciones</h3>
       <p>De planillas a tu CRM, reportes que llegan solos, avisos, integraciones entre sistemas. Lo que hoy hacés a mano, lo hace un sistema.</p>
-      <div class="price"><b>desde $180.000</b><span>3 a 7 días</span></div>
+      <div class="price"><b>desde $180.000</b><span>3 a 7 días</span><em>Express 48 h: +40%</em></div>
     </article>
     <article class="card">
       <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M6 15a9 9 0 1 0 3-6.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M5 5v5h5" fill="none" stroke="#ff4f00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -303,7 +306,7 @@ input[type=range]{width:100%;accent-color:#ff4f00;min-height:32px}
       <li>Página web con dominio y píxel de Meta</li>
       <li>Bot de WhatsApp con IA entrenado con tu negocio</li>
       <li>CRM con reparto de leads y seguimiento</li>
-      <li>Funcionando en 15 a 20 días</li>
+      <li>Funcionando en 15 a 20 días, o en 7 días con entrega express (+$480.000)</li>
       <li>Soporte y mejoras incluidos en el abono</li>
     </ul>
     <p class="off" id="oferta">Lanzamiento: 30% menos en el setup para los primeros 10 clientes que nos dejen contar su caso.</p>
@@ -358,6 +361,7 @@ input[type=range]{width:100%;accent-color:#ff4f00;min-height:32px}
     <details><summary>¿El bot va a parecer un robot?</summary><p>No. Habla como una persona de tu equipo, con la información de tu negocio, y cuando la charla lo necesita le pasa el cliente a una persona con todo el contexto.</p></details>
     <details><summary>¿Me pueden bloquear el número de WhatsApp?</summary><p>Armamos los bots sobre la API oficial de WhatsApp Business de Meta. En el diagnóstico te explicamos qué conviene en tu caso y qué costos de Meta aplican.</p></details>
     <details><summary>¿Qué incluye el abono mensual?</summary><p>Hosting, soporte, mantenimiento y mejoras chicas. Los mensajes que cobra Meta por la API oficial y el dominio se pagan aparte, al costo.</p></details>
+    <details><summary>¿Lo pueden tener antes?</summary><p>Sí, con la entrega express: en la mitad del tiempo o menos, con un recargo del 40% sobre el setup. El plazo corre desde que nos mandás toda la información (textos, precios, accesos) y hay cupos limitados por mes.</p></details>
     <details><summary>¿Hay permanencia mínima?</summary><p>No. Podés darte de baja cuando quieras y te exportamos tus datos en Excel. El setup no se devuelve porque es el trabajo de armar el sistema.</p></details>
     <details><summary>¿Cómo se paga?</summary><p>El setup, 50% al arrancar y 50% al entregar. El abono, por mes adelantado, por transferencia o Mercado Pago, con factura. Los precios son finales y se ajustan cada tres meses por IPC.</p></details>
     <details><summary>¿Trabajan con negocios fuera de Buenos Aires?</summary><p>Sí, con todo el país. Todo se hace por videollamada y WhatsApp.</p></details>
