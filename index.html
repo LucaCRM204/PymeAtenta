@@ -3,6 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) — Google Ads PymeAtenta -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18616847358"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18616847358');
+</script>
 <title>PymeAtenta — Software e IA para PyMEs</title>
 <meta name="description" content="Bots de WhatsApp con IA, CRMs, páginas web y automatizaciones a medida para PyMEs de todo el país. Funcionando en 7 a 15 días.">
 <meta property="og:title" content="PymeAtenta — Software e IA para PyMEs">
@@ -425,6 +433,7 @@ footer details p{max-width:70ch;margin-top:4px}
   const CONFIG = {
     whatsapp: '5491154577623',   // 11 5457-7623 (formato internacional: 549 + 11 + número)
     pixelId: '',                  // ID del píxel de Meta (vacío = no carga)
+    convWhatsApp: 'AW-18616847358/3ct8CO-okcYdEP6Xmq1F', // conversión "Clic a WhatsApp" de Google Ads (vacío = no se envía)
     webhook: '',                  // URL opcional de tu CRM para guardar el formulario (POST JSON)
     costoBot: 120000,             // abono del bot que usa la calculadora
     oferta: true                  // false oculta la oferta de lanzamiento
@@ -439,12 +448,14 @@ footer details p{max-width:70ch;margin-top:4px}
     fbq('init', CONFIG.pixelId); fbq('track', 'PageView');
   }
   const track = (ev, data) => { try { if (window.fbq) fbq('track', ev, data || {}); } catch (e) {} };
+  // Conversión de Google Ads: se dispara en cada clic que abre WhatsApp (Google cuenta una por clic en el anuncio)
+  const convWA = () => { try { if (window.gtag && CONFIG.convWhatsApp) gtag('event', 'conversion', { send_to: CONFIG.convWhatsApp, value: 1.0, currency: 'ARS' }); } catch (e) {} };
   if (!CONFIG.oferta) document.getElementById('oferta')?.remove();
 
   document.querySelectorAll('.js-wa').forEach(a => {
     a.href = wa(a.dataset.msg || 'Hola, quiero más información');
     a.target = '_blank'; a.rel = 'noopener';
-    a.addEventListener('click', () => track('Contact'));
+    a.addEventListener('click', () => { track('Contact'); convWA(); });
   });
 
   // ===== Demo por rubro =====
@@ -530,7 +541,7 @@ footer details p{max-width:70ch;margin-top:4px}
   ['c1', 'c2', 'c3'].forEach(id => $(id).addEventListener('input', calc));
   $('c4').addEventListener('input', () => { const v = parseMoney($('c4').value); $('c4').value = v ? v.toLocaleString('es-AR') : ''; calc(); });
   $('calcwa').target = '_blank'; $('calcwa').rel = 'noopener';
-  $('calcwa').addEventListener('click', () => track('Lead', { content_name: 'calculadora' }));
+  $('calcwa').addEventListener('click', () => { track('Lead', { content_name: 'calculadora' }); convWA(); });
   calc();
 
   // ===== Formulario =====
@@ -543,6 +554,7 @@ footer details p{max-width:70ch;margin-top:4px}
     const data = { nombre, negocio, rubro: v('rubro'), ciudad: v('ciudad'), necesidad: v('necesidad'), origen: 'landing', fecha: new Date().toLocaleString('es-AR') };
     const msg = `Hola, soy ${data.nombre} de ${data.negocio} (${data.rubro}${data.ciudad ? ', ' + data.ciudad : ''}). Quiero un diagnóstico gratis.${data.necesidad ? ' Necesito: ' + data.necesidad : ''}`;
     track('Lead', { content_name: data.rubro });
+    convWA();
     if (CONFIG.webhook) { try { fetch(CONFIG.webhook, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data), keepalive: true }).catch(() => {}); } catch (err) {} }
     const url = wa(msg);
     const link = document.createElement('a'); link.href = url; link.target = '_blank'; link.rel = 'noopener'; link.textContent = 'tocá acá para enviarnos el mensaje';
