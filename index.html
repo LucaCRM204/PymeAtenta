@@ -11,6 +11,7 @@
   gtag('js', new Date());
   gtag('config', 'AW-18616847358');
 </script>
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('mo')</script>
 <title>PymeAtenta — Software e IA para PyMEs</title>
 <meta name="description" content="Bots de WhatsApp con IA, CRMs, páginas web y automatizaciones a medida para PyMEs de todo el país. Funcionando en 7 a 15 días.">
 <meta property="og:title" content="PymeAtenta — Software e IA para PyMEs">
@@ -50,6 +51,34 @@ p{margin:0}a{color:inherit}
 .lead{font-size:17px;color:var(--mute);max-width:62ch}
 .sample{font-size:13px;color:var(--mute)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.btn{transition:transform .15s ease,box-shadow .2s ease,background .2s ease,border-color .2s ease}
+.btn.main:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(255,79,0,.32)}
+/* Movimiento (solo si el sistema no pide reducirlo: clase .mo) */
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+@keyframes wordup{from{opacity:0;transform:translateY(.45em)}}
+@keyframes draw{from{transform:scaleX(0)}}
+@keyframes travel{from{right:78%;opacity:0}15%{opacity:1}to{right:0}}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(255,79,0,.55)}70%,100%{box-shadow:0 0 0 18px rgba(255,79,0,0)}}
+@keyframes ticker{to{transform:translateX(-50%)}}
+@keyframes shine{from{background-position:200% 0}to{background-position:-200% 0}}
+.mo .rv{opacity:0;transform:translateY(26px);transition:opacity .75s cubic-bezier(.2,.7,.2,1),transform .75s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.mo .rv.in{opacity:1;transform:none}
+/* Oferta */
+.promo{background:var(--ink);color:#fff;font-size:14.5px}
+.promo .in{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 14px;padding:9px max(5vw,16px);text-align:center}
+.promo p{margin:0}.promo b{font-weight:600}
+.promo #promo-d{color:#c9ccd1}
+.pbadge{padding:3px 10px;border-radius:999px;font-weight:700;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:#fff;background:linear-gradient(110deg,var(--acc) 40%,#ff9a66 50%,var(--acc) 60%);background-size:200% 100%}
+.mo .pbadge{animation:shine 3.2s linear infinite}
+.promo a{color:#fff;font-weight:600;text-underline-offset:3px}
+@media(max-width:520px){.promo{font-size:13px}.promo .in{gap:2px 10px;padding:8px 14px}.promo .pbadge{display:none}}
+.was{color:var(--mute);font-weight:500;text-decoration-thickness:1.5px}
+.now{color:var(--ink)}
+.offpill{display:inline-block;padding:2px 9px;border-radius:999px;background:color-mix(in srgb,var(--acc) 14%,transparent);color:var(--acc-ink)!important;font-size:13px;font-weight:600;white-space:nowrap}
+.fine{margin-top:8px;font-size:13.5px;color:var(--mute);max-width:80ch}
+.price b .was{font-size:15px}
+.amt .was{display:block;font-size:.38em;letter-spacing:0;margin-bottom:6px}
 </style>
 </head>
 <body>
@@ -63,6 +92,11 @@ p{margin:0}a{color:inherit}
 .nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 @media(max-width:860px){.nav ul{display:none}.nav .btn{margin-left:auto}}
 </style>
+<div class="promo" id="promo" hidden><div class="in">
+  <span class="pbadge">Oferta</span>
+  <p><b id="promo-t"></b> <span id="promo-d"></span></p>
+  <a class="js-wa" id="promo-cta" href="#contacto">Aprovechala</a>
+</div></div>
 <nav class="nav" aria-label="Principal"><div class="in">
   <a class="logo" href="#inicio" aria-label="PymeAtenta, inicio">
     <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M4 8a5 5 0 0 1 5-5h10a5 5 0 0 1 5 5v7a5 5 0 0 1-5 5h-7l-6 5v-5.4A5 5 0 0 1 4 15z" fill="currentColor"/><path d="M9.5 11.5l3 3 5.5-6" fill="none" stroke="#eef0f2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24.5" cy="5.5" r="4.5" fill="#ff4f00" stroke="#eef0f2" stroke-width="2"/></svg>
@@ -111,9 +145,27 @@ p{margin:0}a{color:inherit}
 .read .note{font-size:15px;color:var(--mute);max-width:52ch}
 @media(max-width:860px){.inst{grid-template-columns:minmax(0,1fr)}.phone{border-right:0;border-bottom:1px solid var(--line)}}
 @media(max-width:520px){.tl.hide{display:none}.ptr{font-size:12px}}
+.hero h1 .w{display:inline-block}
+.hero h1 .hl{position:relative}
+.hero h1 .hl::after{content:"";position:absolute;left:0;right:.25em;bottom:.04em;height:.09em;background:var(--acc);border-radius:2px;transform-origin:left}
+.mo .hero h1 .w{animation:wordup .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*70ms)}
+.mo .hero h1 .hl::after{animation:draw .6s .6s cubic-bezier(.2,.7,.2,1) both}
+.mo .hero .lead,.mo .hero .ctas,.mo .hero .trust,.mo .hero .inst{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.mo .hero .lead{animation-delay:.25s}.mo .hero .ctas{animation-delay:.35s}.mo .hero .trust{animation-delay:.45s}.mo .hero .inst{animation-delay:.55s}
+.mo .hero .msgs .m,.mo .hero .crm{animation:pop .45s ease both}
+.mo .hero .msgs .m:nth-child(1){animation-delay:1s}.mo .hero .msgs .m:nth-child(2){animation-delay:1.9s}.mo .hero .msgs .m:nth-child(3){animation-delay:2.8s}.mo .hero .msgs .m:nth-child(4){animation-delay:3.7s}.mo .hero .crm{animation-delay:4.5s}
+.mo .scale .rule{transform-origin:left;animation:draw 1s .9s cubic-bezier(.2,.7,.2,1) both}
+.mo .ptr.slow{animation:travel 2.6s 1.2s cubic-bezier(.3,.6,.2,1) both}
+.ticker{overflow:hidden;border-block:1px solid var(--line);background:var(--paper);padding:15px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.tk{display:flex;width:max-content}
+.tk .g{display:flex;flex:none}
+.tk span{display:flex;align-items:center;gap:26px;padding-right:26px;font-weight:600;font-size:17px;white-space:nowrap}
+.tk span::after{content:"";width:7px;height:7px;border-radius:50%;background:var(--acc)}
+.mo .tk{animation:ticker 40s linear infinite}
+.ticker:hover .tk{animation-play-state:paused}
 </style>
 <header class="band hero" id="inicio"><div class="wrap">
-  <h1>Que ninguna consulta se te enfríe.</h1>
+  <h1><span class="w" style="--i:0">Que</span> <span class="w" style="--i:1">ninguna</span> <span class="w" style="--i:2">consulta</span> <span class="w" style="--i:3">se</span> <span class="w" style="--i:4">te</span> <span class="w hl" style="--i:5">enfríe.</span></h1>
   <p class="lead">Software e IA a medida para PyMEs de todo el país: bots de WhatsApp que atienden al instante, CRMs que ordenan a tus vendedores, webs que traen clientes y automatizaciones que te sacan trabajo de encima.</p>
   <div class="ctas">
     <a class="btn main js-wa" data-msg="Hola, quiero un diagnóstico gratis para mi negocio" href="#contacto">Pedí tu diagnóstico gratis</a>
@@ -149,6 +201,8 @@ p{margin:0}a{color:inherit}
     </div>
   </div>
 </div></header>
+
+<div class="ticker" role="region" aria-label="Rubros que atendemos"><div class="tk"><div class="g"><span>Inmobiliarias</span><span>Concesionarias</span><span>Clínicas y consultorios</span><span>Distribuidoras</span><span>Estudios contables</span><span>Comercios</span><span>Gimnasios</span><span>Agencias de viajes</span><span>Talleres</span><span>Institutos y escuelas</span><span>Mueblerías</span><span>Ópticas</span></div><div class="g" aria-hidden="true"><span>Inmobiliarias</span><span>Concesionarias</span><span>Clínicas y consultorios</span><span>Distribuidoras</span><span>Estudios contables</span><span>Comercios</span><span>Gimnasios</span><span>Agencias de viajes</span><span>Talleres</span><span>Institutos y escuelas</span><span>Mueblerías</span><span>Ópticas</span></div></div></div>
 
 <style>
 .demo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
@@ -231,12 +285,16 @@ input[type=range]{width:100%;accent-color:#ff4f00;min-height:32px}
 
 <style>
 .svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.card:hover,.mo .card.rv.in:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(13,14,16,.08);border-color:color-mix(in srgb,var(--acc) 35%,var(--line))}
 .card h3{font-size:20px;letter-spacing:-.01em}
 .card p{color:var(--mute);font-size:15.5px}
 .price{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-size:15px;display:flex;flex-wrap:wrap;gap:4px 14px}
 .price b{font-size:17px;white-space:nowrap}.price span{white-space:nowrap;color:var(--mute)}
 .price em{flex-basis:100%;font-style:normal;font-size:14px;font-weight:600;color:var(--acc-ink)}
+.card .btn.wa{margin-top:6px;min-height:44px;width:100%;font-size:15px;border-color:var(--line);background:var(--bg)}
+.card .btn.wa svg{flex:none}
+.card .btn.wa:hover{border-color:var(--acc);color:var(--acc-ink)}
 .xp{margin-top:14px;display:inline-block;padding:10px 14px;border-radius:12px;background:color-mix(in srgb,var(--acc) 12%,transparent);font-size:15.5px;max-width:70ch}
 @media(max-width:960px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.svc{grid-template-columns:minmax(0,1fr)}}
@@ -245,45 +303,52 @@ input[type=range]{width:100%;accent-color:#ff4f00;min-height:32px}
   <h2>Servicios y precios</h2>
   <p class="lead" style="margin-top:12px">Precios finales, con factura. Un setup único para armarlo y un abono mensual que incluye hosting, soporte y mejoras.</p>
   <p class="xp"><b>¿Lo necesitás ya?</b> Con la entrega express lo tenés en la mitad del tiempo, con un recargo del 40% sobre el setup. Cupos limitados por mes.</p>
+  <p class="fine" id="oferta-fine" hidden></p>
   <div class="svc">
     <article class="card">
       <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M5 7h20v13H13l-6 5v-5H5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="11" cy="13.5" r="1.6" fill="#ff4f00"/><circle cx="15" cy="13.5" r="1.6" fill="#ff4f00"/><circle cx="19" cy="13.5" r="1.6" fill="#ff4f00"/></svg>
       <h3>Bot de WhatsApp con IA</h3>
       <p>Atiende las 24 horas con la información de tu negocio, responde precios y dudas, toma los datos, califica y te pasa el cliente cuando está listo.</p>
-      <div class="price"><b>$390.000</b><span>+ $120.000/mes</span><span>7 días</span><em>Express 72 h: +$160.000</em></div>
+      <div class="price"><b data-setup="390000">$390.000</b><span>+ $120.000/mes</span><span>7 días</span><em>Express 72 h: +$160.000</em></div>
+      <a class="btn wa js-wa" data-msg="Hola, quiero consultar por el Bot de WhatsApp con IA para mi negocio" href="#contacto"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4.3A2.5 2.5 0 0 1 4 13.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Consultar por WhatsApp</a>
     </article>
     <article class="card">
       <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="4" y="5" width="22" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 11h22M11 11v14" stroke="currentColor" stroke-width="2"/><rect x="14" y="15" width="8" height="3" rx="1.5" fill="#ff4f00"/></svg>
       <h3>CRM a medida</h3>
       <p>Todos los leads de Meta, tu web y WhatsApp en un lugar. Se reparten solos entre tus vendedores, con recordatorios de seguimiento y un tablero para ver todo.</p>
-      <div class="price"><b>$850.000</b><span>+ $160.000/mes</span><span>15 días</span><em>Express 7 días: +$340.000</em></div>
+      <div class="price"><b data-setup="850000">$850.000</b><span>+ $160.000/mes</span><span>15 días</span><em>Express 7 días: +$340.000</em></div>
+      <a class="btn wa js-wa" data-msg="Hola, quiero consultar por el CRM de PymeAtenta para mi negocio" href="#contacto"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4.3A2.5 2.5 0 0 1 4 13.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Consultar por WhatsApp</a>
     </article>
     <article class="card">
       <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="4" y="5" width="22" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 11h14M8 15h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="8" y="19" width="8" height="3" rx="1.5" fill="#ff4f00"/></svg>
       <h3>Página web que vende</h3>
       <p>Una página pensada para convertir: botón de WhatsApp, formulario conectado a tu CRM, píxel de Meta y dominio propio.</p>
-      <div class="price"><b>$290.000</b><span>+ $25.000/mes</span><span>5 días</span><em>Express 48 h: +$120.000</em></div>
+      <div class="price"><b data-setup="290000">$290.000</b><span>+ $25.000/mes</span><span>5 días</span><em>Express 48 h: +$120.000</em></div>
+      <a class="btn wa js-wa" data-msg="Hola, quiero consultar por una página web para mi negocio" href="#contacto"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4.3A2.5 2.5 0 0 1 4 13.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Consultar por WhatsApp</a>
     </article>
     <article class="card">
       <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="9" cy="9" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="21" cy="21" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 9h5a3 3 0 0 1 3 3v5" fill="none" stroke="#ff4f00" stroke-width="2"/></svg>
       <h3>Automatizaciones</h3>
       <p>De planillas a tu CRM, reportes que llegan solos, avisos, integraciones entre sistemas. Lo que hoy hacés a mano, lo hace un sistema.</p>
-      <div class="price"><b>desde $180.000</b><span>3 a 7 días</span><em>Express 48 h: +40%</em></div>
+      <div class="price"><b data-setup="180000" data-prefix="desde ">desde $180.000</b><span>3 a 7 días</span><em>Express 48 h: +40%</em></div>
+      <a class="btn wa js-wa" data-msg="Hola, quiero consultar por una automatización para mi negocio" href="#contacto"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4.3A2.5 2.5 0 0 1 4 13.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Consultar por WhatsApp</a>
     </article>
     <article class="card">
       <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M6 15a9 9 0 1 0 3-6.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M5 5v5h5" fill="none" stroke="#ff4f00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <h3>Reactivación de clientes</h3>
       <p>Una campaña por WhatsApp a tu propia base de clientes con una oferta nueva. Las respuestas entran al CRM listas para vender.</p>
       <div class="price"><b>$250.000</b><span>por campaña</span><span>5 días</span></div>
+      <a class="btn wa js-wa" data-msg="Hola, quiero consultar por una campaña de reactivación de clientes" href="#contacto"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4.3A2.5 2.5 0 0 1 4 13.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Consultar por WhatsApp</a>
     </article>
     <article class="card">
       <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M11 9l-6 6 6 6M19 9l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 7l-4 16" stroke="#ff4f00" stroke-width="2" stroke-linecap="round"/></svg>
       <h3>Software a medida</h3>
       <p>Sistemas de gestión, portales para clientes, apps internas. Si tu negocio lo necesita y no existe, lo programamos.</p>
       <div class="price"><b>desde $1.800.000</b><span>a cotizar</span></div>
+      <a class="btn wa js-wa" data-msg="Hola, quiero cotizar un software a medida" href="#contacto"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4.3A2.5 2.5 0 0 1 4 13.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Consultar por WhatsApp</a>
     </article>
   </div>
-  <p class="lead" style="margin-top:20px">¿Tenés una concesionaria o agencia de autos? Conocé <b>AutoAtento</b>, nuestro CRM con agente de IA para el rubro automotor: <a class="js-wa" data-msg="Hola, quiero conocer AutoAtento para mi concesionaria" href="#contacto">pedí una demo</a>.</p>
+  <p class="lead" style="margin-top:20px">Nuestro CRM, con agente de IA, ya viene preparado para tu rubro: concesionarias, inmobiliarias, consultorios, comercios y estudios. <a class="js-wa" data-msg="Hola, quiero ver una demo del CRM de PymeAtenta para mi rubro" href="#contacto">Pedí una demo</a>.</p>
 </div></section>
 
 <style>
@@ -308,7 +373,7 @@ input[type=range]{width:100%;accent-color:#ff4f00;min-height:32px}
     <div class="flow" aria-label="Recorrido del cliente"><div>Anuncio</div><div>WhatsApp con IA</div><div>CRM</div><div>Venta</div></div>
   </div>
   <div class="pbox">
-    <p class="amt">$1.200.000</p>
+    <p class="amt" data-setup="1200000">$1.200.000</p>
     <p class="sub">+ $220.000 por mes · precio final</p>
     <ul>
       <li>Página web con dominio y píxel de Meta</li>
@@ -317,7 +382,7 @@ input[type=range]{width:100%;accent-color:#ff4f00;min-height:32px}
       <li>Funcionando en 15 a 20 días, o en 7 días con entrega express (+$480.000)</li>
       <li>Soporte y mejoras incluidos en el abono</li>
     </ul>
-    <p class="off" id="oferta">Lanzamiento: 30% menos en el setup para los primeros 10 clientes que nos dejen contar su caso.</p>
+    <p class="off" id="oferta" hidden></p>
     <a class="btn main js-wa" data-msg="Hola, me interesa el Pack Máquina de ventas" href="#contacto">Quiero el pack</a>
   </div>
 </div></section>
@@ -371,7 +436,7 @@ input[type=range]{width:100%;accent-color:#ff4f00;min-height:32px}
     <details><summary>¿Qué incluye el abono mensual?</summary><p>Hosting, soporte, mantenimiento y mejoras chicas. Los mensajes que cobra Meta por la API oficial y el dominio se pagan aparte, al costo.</p></details>
     <details><summary>¿Lo pueden tener antes?</summary><p>Sí, con la entrega express: en la mitad del tiempo o menos, con un recargo del 40% sobre el setup. El plazo corre desde que nos mandás toda la información (textos, precios, accesos) y hay cupos limitados por mes.</p></details>
     <details><summary>¿Hay permanencia mínima?</summary><p>No. Podés darte de baja cuando quieras y te exportamos tus datos en Excel. El setup no se devuelve porque es el trabajo de armar el sistema.</p></details>
-    <details><summary>¿Cómo se paga?</summary><p>El setup, 50% al arrancar y 50% al entregar. El abono, por mes adelantado, por transferencia o Mercado Pago, con factura. Los precios son finales y se ajustan cada tres meses por IPC.</p></details>
+    <details><summary>¿Cómo se paga?</summary><p>El setup, 50% al arrancar y 50% al entregar. El abono, por mes adelantado, por transferencia o Mercado Pago, con factura. Los precios son finales y se ajustan cada tres meses por IPC.<span id="oferta-faq"></span></p></details>
     <details><summary>¿Trabajan con negocios fuera de Buenos Aires?</summary><p>Sí, con todo el país. Todo se hace por videollamada y WhatsApp.</p></details>
     <details><summary>Ya tengo un sistema o una web, ¿lo puedo conectar?</summary><p>En la mayoría de los casos sí. Lo vemos en el diagnóstico y te decimos qué se puede integrar y qué no.</p></details>
   </div>
@@ -417,6 +482,7 @@ footer details summary{cursor:pointer;min-height:44px;display:flex;align-items:c
 footer details p{max-width:70ch;margin-top:4px}
 .fab{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:30;display:flex;align-items:center;gap:10px;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;font-size:15px;border-radius:999px;padding:0 20px 0 16px;min-height:56px;box-shadow:0 8px 24px rgba(0,0,0,.22)}
 @media(max-width:520px){.fab span{display:none}.fab{padding:0;width:56px;justify-content:center}}
+.mo .fab::after{content:"";position:absolute;inset:0;border-radius:inherit;animation:ring 2.6s 2.5s infinite;pointer-events:none}
 </style>
 <footer class="band"><div class="wrap">
   <p>PymeAtenta · Buenos Aires, Argentina · Atendemos todo el país</p>
@@ -436,7 +502,9 @@ footer details p{max-width:70ch;margin-top:4px}
     convWhatsApp: 'AW-18616847358/3ct8CO-okcYdEP6Xmq1F', // conversión "Clic a WhatsApp" de Google Ads (vacío = no se envía)
     webhook: '',                  // URL opcional de tu CRM para guardar el formulario (POST JSON)
     costoBot: 120000,             // abono del bot que usa la calculadora
-    oferta: true                  // false oculta la oferta de lanzamiento
+    oferta: true,                 // false apaga la oferta en toda la página
+    descuentoContado: 25,         // % de descuento en el setup pagándolo completo al arrancar
+    ofertaHasta: '2026-12-31'     // último día de la oferta (AAAA-MM-DD); después se oculta sola
   };
 
   const wa = msg => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;
@@ -450,7 +518,34 @@ footer details p{max-width:70ch;margin-top:4px}
   const track = (ev, data) => { try { if (window.fbq) fbq('track', ev, data || {}); } catch (e) {} };
   // Conversión de Google Ads: se dispara en cada clic que abre WhatsApp (Google cuenta una por clic en el anuncio)
   const convWA = () => { try { if (window.gtag && CONFIG.convWhatsApp) gtag('event', 'conversion', { send_to: CONFIG.convWhatsApp, value: 1.0, currency: 'ARS' }); } catch (e) {} };
-  if (!CONFIG.oferta) document.getElementById('oferta')?.remove();
+
+  // ===== Oferta: descuento en el setup pagándolo completo al arrancar =====
+  const ofertaFin = new Date(CONFIG.ofertaHasta + 'T23:59:59-03:00');
+  const diasOferta = Math.ceil((ofertaFin - Date.now()) / 864e5);
+  const pct = Number(CONFIG.descuentoContado) || 0;
+  const ofertaActiva = CONFIG.oferta && pct > 0 && diasOferta > 0;
+  if (ofertaActiva) {
+    const hasta = ofertaFin.toLocaleDateString('es-AR', { day: 'numeric', month: 'numeric', timeZone: 'America/Argentina/Buenos_Aires' });
+    const quedan = diasOferta === 1 ? 'último día' : `quedan ${diasOferta} días`;
+    document.getElementById('promo-t').textContent = `${pct}% off en el setup pagándolo completo al arrancar`;
+    document.getElementById('promo-d').textContent = `· Hasta el ${hasta} · ${quedan}`;
+    document.getElementById('promo-cta').dataset.msg = `Hola, quiero aprovechar el ${pct}% off en el setup`;
+    document.getElementById('promo').hidden = false;
+    document.querySelectorAll('[data-setup]').forEach(el => {
+      const base = Number(el.dataset.setup), pre = el.dataset.prefix || '';
+      el.innerHTML = `<s class="was"><span class="sr">Antes </span>${pre}${ars(base)}</s> <span class="now"><span class="sr">Ahora </span>${pre}${ars(base * (1 - pct / 100))}</span>`;
+      if (el.closest('.price')) { const pill = document.createElement('span'); pill.className = 'offpill'; pill.textContent = `-${pct}% pagando al arrancar`; el.after(pill); }
+    });
+    const of = document.getElementById('oferta');
+    of.textContent = `Oferta: ${pct}% off en el setup pagándolo completo al arrancar. Válida hasta el ${hasta}.`;
+    of.hidden = false;
+    const fine = document.getElementById('oferta-fine');
+    fine.textContent = `Oferta hasta el ${hasta}: ${pct}% off en el setup de bots, CRM, páginas web, automatizaciones y el Pack, pagándolo completo al arrancar. No aplica al abono mensual ni al recargo express.`;
+    fine.hidden = false;
+    document.getElementById('oferta-faq').textContent = ` Hasta el ${hasta}, si pagás el setup completo al arrancar tenés ${pct}% de descuento.`;
+  } else {
+    ['promo', 'oferta', 'oferta-fine', 'oferta-faq'].forEach(id => document.getElementById(id)?.remove());
+  }
 
   document.querySelectorAll('.js-wa').forEach(a => {
     a.href = wa(a.dataset.msg || 'Hola, quiero más información');
@@ -562,6 +657,24 @@ footer details p{max-width:70ch;margin-top:4px}
     ok.classList.add('show');
     try { window.open(url, '_blank', 'noopener'); } catch (err) {}
   });
+
+  // ===== Movimiento al hacer scroll =====
+  if (document.documentElement.classList.contains('mo') && 'IntersectionObserver' in window) {
+    const sel = 'section h2, section .lead, section .xp, .tabs, .dphone, .points li, .calc .wrap > *, .card, .pack .grid > *, .flow div, .step, .proof > *, .faq details, .contact > *';
+    const list = [...document.querySelectorAll(sel)];
+    const items = list.filter(el => !list.some(o => o !== el && o.contains(el)));
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (!e.isIntersecting) return;
+      const el = e.target; el.classList.add('in'); io.unobserve(el);
+      setTimeout(() => el.style.removeProperty('--d'), 1400);
+    }), { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    const count = new Map();
+    items.forEach(el => {
+      const n = count.get(el.parentElement) || 0; count.set(el.parentElement, n + 1);
+      el.style.setProperty('--d', Math.min(n * 0.08, 0.4) + 's');
+      el.classList.add('rv'); io.observe(el);
+    });
+  }
 
   const ld = document.createElement('script'); ld.type = 'application/ld+json';
   ld.textContent = JSON.stringify({ '@context': 'https://schema.org', '@type': 'ProfessionalService', name: 'PymeAtenta', description: 'Software e IA a medida para PyMEs: bots de WhatsApp, CRMs, webs y automatizaciones.', areaServed: 'AR' });
