@@ -452,6 +452,7 @@ input[type=range]{width:100%;accent-color:#ff4f00;min-height:32px}
 .ok{display:none;font-size:15px;padding:12px 14px;border-radius:12px;background:color-mix(in srgb,var(--acc) 14%,transparent)}.ok.show{display:block}
 @media(max-width:860px){.contact{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.row2{grid-template-columns:minmax(0,1fr)}}
+.hp{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
 </style>
 <section class="band" id="contacto" style="padding-top:0"><div class="wrap contact">
   <div>
@@ -466,9 +467,11 @@ input[type=range]{width:100%;accent-color:#ff4f00;min-height:32px}
       <label>Negocio<input name="negocio" id="negocio" autocomplete="organization" required></label>
     </div>
     <div class="row2">
-      <label>Rubro<select name="rubro" id="rubro"><option>Inmobiliaria</option><option>Concesionaria o agencia</option><option>Salud</option><option>Comercio o distribuidora</option><option>Servicios profesionales</option><option>Educación</option><option>Otro</option></select></label>
+      <label>Tu WhatsApp<input name="telefono" id="telefono" type="tel" inputmode="tel" autocomplete="tel" placeholder="Ej: 11 5555-5555" required></label>
       <label>Ciudad<input name="ciudad" id="ciudad" autocomplete="address-level2"></label>
     </div>
+    <label>Rubro<select name="rubro" id="rubro"><option>Inmobiliaria</option><option>Concesionaria o agencia</option><option>Salud</option><option>Comercio o distribuidora</option><option>Servicios profesionales</option><option>Educación</option><option>Otro</option></select></label>
+    <div class="hp" aria-hidden="true"><label>Tu sitio web<input name="website" id="website" tabindex="-1" autocomplete="off"></label></div>
     <label>¿Qué querés resolver?<textarea name="necesidad" id="necesidad" placeholder="Por ejemplo: respondemos tarde los WhatsApp y los vendedores no hacen seguimiento"></textarea></label>
     <button class="btn main" type="submit">Enviar y abrir WhatsApp</button>
     <p class="ok" id="ok" role="status"></p>
@@ -500,7 +503,7 @@ footer details p{max-width:70ch;margin-top:4px}
     whatsapp: '5491154577623',   // 11 5457-7623 (formato internacional: 549 + 11 + número)
     pixelId: '',                  // ID del píxel de Meta (vacío = no carga)
     convWhatsApp: 'AW-18616847358/3ct8CO-okcYdEP6Xmq1F', // conversión "Clic a WhatsApp" de Google Ads (vacío = no se envía)
-    webhook: '',                  // URL opcional de tu CRM para guardar el formulario (POST JSON)
+    webhook: 'https://autoatento-backend-production.up.railway.app/api/public/leads/pymeatenta', // CRM PymeAtenta: guarda cada formulario como lead (POST JSON)
     costoBot: 120000,             // abono del bot que usa la calculadora
     oferta: true,                 // false apaga la oferta en toda la página
     descuentoContado: 25,         // % de descuento en el setup pagándolo completo al arrancar
@@ -644,9 +647,10 @@ footer details p{max-width:70ch;margin-top:4px}
   form.addEventListener('submit', e => {
     e.preventDefault();
     const v = id => $(id).value.trim();
-    const nombre = v('nombre'), negocio = v('negocio');
-    if (!nombre || !negocio) { ok.textContent = 'Completá tu nombre y el de tu negocio.'; ok.classList.add('show'); $(nombre ? 'negocio' : 'nombre').focus(); return; }
-    const data = { nombre, negocio, rubro: v('rubro'), ciudad: v('ciudad'), necesidad: v('necesidad'), origen: 'landing', fecha: new Date().toLocaleString('es-AR') };
+    const nombre = v('nombre'), negocio = v('negocio'), telefono = v('telefono');
+    const falta = !nombre ? 'nombre' : !negocio ? 'negocio' : telefono.replace(/\D/g, '').length < 8 ? 'telefono' : '';
+    if (falta) { ok.textContent = falta === 'telefono' ? 'Dejanos tu WhatsApp con código de área para poder escribirte.' : 'Completá tu nombre y el de tu negocio.'; ok.classList.add('show'); $(falta).focus(); return; }
+    const data = { nombre, negocio, telefono, rubro: v('rubro'), ciudad: v('ciudad'), necesidad: v('necesidad'), origen: 'landing', fecha: new Date().toLocaleString('es-AR', { timeZone: 'America/Argentina/Buenos_Aires', hourCycle: 'h23' }), website: $('website').value };
     const msg = `Hola, soy ${data.nombre} de ${data.negocio} (${data.rubro}${data.ciudad ? ', ' + data.ciudad : ''}). Quiero un diagnóstico gratis.${data.necesidad ? ' Necesito: ' + data.necesidad : ''}`;
     track('Lead', { content_name: data.rubro });
     convWA();
