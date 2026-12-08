@@ -62,7 +62,8 @@
       "priceSpecification": {
        "@type": "PriceSpecification",
        "minPrice": 290000,
-       "priceCurrency": "ARS"
+       "priceCurrency": "ARS",
+       "valueAddedTaxIncluded": false
       }
      },
      {
@@ -74,7 +75,8 @@
       "priceSpecification": {
        "@type": "PriceSpecification",
        "minPrice": 390000,
-       "priceCurrency": "ARS"
+       "priceCurrency": "ARS",
+       "valueAddedTaxIncluded": false
       }
      },
      {
@@ -86,7 +88,8 @@
       "priceSpecification": {
        "@type": "PriceSpecification",
        "minPrice": 250000,
-       "priceCurrency": "ARS"
+       "priceCurrency": "ARS",
+       "valueAddedTaxIncluded": false
       }
      },
      {
@@ -98,7 +101,8 @@
       "priceSpecification": {
        "@type": "PriceSpecification",
        "minPrice": 150000,
-       "priceCurrency": "ARS"
+       "priceCurrency": "ARS",
+       "valueAddedTaxIncluded": false
       }
      },
      {
@@ -110,7 +114,8 @@
       "priceSpecification": {
        "@type": "PriceSpecification",
        "minPrice": 190000,
-       "priceCurrency": "ARS"
+       "priceCurrency": "ARS",
+       "valueAddedTaxIncluded": false
       }
      },
      {
@@ -122,7 +127,8 @@
       "priceSpecification": {
        "@type": "PriceSpecification",
        "minPrice": 1200000,
-       "priceCurrency": "ARS"
+       "priceCurrency": "ARS",
+       "valueAddedTaxIncluded": false
       }
      },
      {
@@ -134,7 +140,21 @@
       "priceSpecification": {
        "@type": "PriceSpecification",
        "minPrice": 790000,
-       "priceCurrency": "ARS"
+       "priceCurrency": "ARS",
+       "valueAddedTaxIncluded": false
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Atiendex: turnos por WhatsApp con IA (por mes)"
+      },
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 29900,
+       "priceCurrency": "ARS",
+       "valueAddedTaxIncluded": false
       }
      }
     ]
@@ -245,7 +265,7 @@
      "name": "¿Qué incluye el abono mensual?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Hosting, soporte, mantenimiento, mejoras chicas y las conversaciones del bot de tu plan: 300 por mes en el Bot y 600 en el Pack. Si tu bot atiende más, no se corta: se suma un bloque de 200 conversaciones por $20.000 en el próximo cobro. El dominio se paga aparte, al costo."
+      "text": "Hosting, soporte, mantenimiento, mejoras chicas y las conversaciones del bot de tu plan: 300 por mes en el Bot y 600 en el Pack. Si tu bot atiende más, no se corta: se suma un bloque de 200 conversaciones por $20.000 + IVA en el próximo cobro. El dominio se paga aparte, al costo."
      }
     },
     {
@@ -269,7 +289,7 @@
      "name": "¿Cómo se paga?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "El setup, 50% al arrancar y 50% al entregar, con tarjeta de crédito (en cuotas) o débito, Mercado Pago, Rapipago, Pago Fácil o transferencia. El abono se debita solo cada mes de tu tarjeta con Mercado Pago, o lo pagás por transferencia. Siempre con factura. Si el abono se atrasa, se suma un recargo del 5%. Los precios publicados son desde: antes de arrancar te pasamos el valor cerrado por escrito. Se ajustan cada tres meses por IPC."
+      "text": "El setup, 50% al arrancar y 50% al entregar, con tarjeta de crédito (en cuotas) o débito, Mercado Pago, Rapipago, Pago Fácil o transferencia. El abono se debita solo cada mes de tu tarjeta con Mercado Pago, o lo pagás por transferencia. Siempre con factura, y los precios publicados son más IVA. Si el abono se atrasa, se suma un recargo del 5%. Los precios publicados son desde: antes de arrancar te pasamos el valor cerrado por escrito. Se ajustan cada tres meses por IPC."
      }
     },
     {
@@ -374,6 +394,7 @@ p{margin:0}a{color:inherit}
 .ddm a{display:flex;justify-content:space-between;gap:16px;white-space:nowrap;padding:10px 12px;border-radius:10px;color:var(--ink)!important;font-size:15px;text-decoration:none}
 .ddm a small{color:var(--mute);font-size:13px;white-space:nowrap}
 .ddm a:hover,.ddm a:focus-visible{background:var(--bg)}
+.ddiva{display:block;padding:8px 12px 4px;font-size:12.5px;color:var(--mute)}
 .dd.open .ddm{display:block}
 @media(hover:hover){.dd:hover .ddm,.dd:focus-within .ddm{display:block}}
 .burger{display:none;width:48px;height:48px;margin-left:4px;border:1.5px solid var(--line);border-radius:12px;background:var(--paper);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px}
@@ -387,9 +408,14 @@ p{margin:0}a{color:inherit}
 .mgrp a{display:flex;justify-content:space-between;gap:12px;padding:11px 0;text-decoration:none;font-size:16px;min-height:44px;align-items:center}
 .mgrp a small{color:var(--mute);font-size:14px}
 .mmenu .btn{width:100%;margin-top:14px}
-@media(max-width:960px){.nav .menu{display:none}.nav .navcta{margin-left:auto}.burger{display:flex}}
-@media(min-width:961px){.mmenu{display:none!important}}
+@media(max-width:1080px){.nav .menu{display:none}.nav .navcta{margin-left:auto}.burger{display:flex}}
+@media(min-width:1081px){.mmenu{display:none!important}}
 .menu-open .fab{display:none}
+.newpill{margin-left:6px;padding:2px 7px;border-radius:999px;background:#D62839;color:#fff;font-size:10.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;vertical-align:2px}
+.nav ul a.navatx{color:var(--ink);font-weight:600}
+.nav ul a[aria-current=page]{color:var(--ink)}
+.nav ul a,.dd>button{white-space:nowrap}
+@media(max-width:1220px){.nav .in{gap:18px}.nav ul{gap:16px}}
 @media(max-width:380px){.nav .navcta{padding:0 14px}}
 </style>
 <div class="promo" id="promo" hidden><div class="in">
@@ -406,7 +432,8 @@ p{margin:0}a{color:inherit}
     <li class="dd"><button type="button" aria-expanded="false" aria-controls="dd-rubros">Rubros <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       <div class="ddm" id="dd-rubros"><a href="/inmobiliarias">Inmobiliarias</a><a href="/concesionarias">Concesionarias</a><a href="/consultorios">Clínicas y consultorios</a><a href="/comercios">Comercios y tiendas</a><a href="/estudios">Estudios profesionales</a></div></li>
     <li class="dd"><button type="button" aria-expanded="false" aria-controls="dd-servicios">Servicios <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      <div class="ddm" id="dd-servicios"><a href="#bot">Bot de WhatsApp con IA <small>desde $290.000</small></a><a href="#crm">CRM a medida <small>desde $390.000</small></a><a href="#web">Página web que vende <small>desde $250.000</small></a><a href="#automatizaciones">Automatizaciones <small>desde $150.000</small></a><a href="#reactivacion">Reactivación de clientes <small>desde $190.000</small></a><a href="#software">Software a medida <small>desde $1.200.000</small></a><a href="#pack">Pack Máquina de ventas <small>desde $790.000</small></a></div></li>
+      <div class="ddm" id="dd-servicios"><a href="/atiendex">Atiendex: turnos 24/7 <small>desde $29.900/mes</small></a><a href="#bot">Bot de WhatsApp con IA <small>desde $290.000</small></a><a href="#crm">CRM a medida <small>desde $390.000</small></a><a href="#web">Página web que vende <small>desde $250.000</small></a><a href="#automatizaciones">Automatizaciones <small>desde $150.000</small></a><a href="#reactivacion">Reactivación de clientes <small>desde $190.000</small></a><a href="#software">Software a medida <small>desde $1.200.000</small></a><a href="#pack">Pack Máquina de ventas <small>desde $790.000</small></a><small class="ddiva">Precios más IVA, con factura.</small></div></li>
+    <li><a class="navatx" href="/atiendex">Atiendex<span class="newpill">Nuevo</span></a></li>
     <li><a href="#demo">Demo</a></li>
     <li><a href="#auditoria">Auditoría gratis</a></li>
     <li><a href="#preguntas">Preguntas</a></li>
@@ -416,8 +443,8 @@ p{margin:0}a{color:inherit}
 </div>
 <div class="mmenu" id="mmenu" hidden>
   <div class="mgrp"><p>Rubros</p><a href="/inmobiliarias">Inmobiliarias</a><a href="/concesionarias">Concesionarias</a><a href="/consultorios">Clínicas y consultorios</a><a href="/comercios">Comercios y tiendas</a><a href="/estudios">Estudios profesionales</a></div>
-  <div class="mgrp"><p>Servicios</p><a href="#bot">Bot de WhatsApp con IA <small>desde $290.000</small></a><a href="#crm">CRM a medida <small>desde $390.000</small></a><a href="#web">Página web que vende <small>desde $250.000</small></a><a href="#automatizaciones">Automatizaciones <small>desde $150.000</small></a><a href="#reactivacion">Reactivación de clientes <small>desde $190.000</small></a><a href="#software">Software a medida <small>desde $1.200.000</small></a><a href="#pack">Pack Máquina de ventas <small>desde $790.000</small></a></div>
-  <div class="mgrp"><p>Más</p><a href="#demo">Mirá la demo</a><a href="#auditoria">Auditoría gratis</a><a href="#preguntas">Preguntas frecuentes</a></div>
+  <div class="mgrp"><p>Servicios</p><a href="/atiendex">Atiendex: turnos 24/7 <small>desde $29.900/mes</small></a><a href="#bot">Bot de WhatsApp con IA <small>desde $290.000</small></a><a href="#crm">CRM a medida <small>desde $390.000</small></a><a href="#web">Página web que vende <small>desde $250.000</small></a><a href="#automatizaciones">Automatizaciones <small>desde $150.000</small></a><a href="#reactivacion">Reactivación de clientes <small>desde $190.000</small></a><a href="#software">Software a medida <small>desde $1.200.000</small></a><a href="#pack">Pack Máquina de ventas <small>desde $790.000</small></a><small class="ddiva">Precios más IVA, con factura.</small></div>
+  <div class="mgrp"><p>Más</p><a href="/atiendex">Atiendex: turnos por WhatsApp <small>Nuevo</small></a><a href="#demo">Mirá la demo</a><a href="#auditoria">Auditoría gratis</a><a href="#preguntas">Preguntas frecuentes</a></div>
   <a class="btn main js-wa" data-msg="Hola, quiero info de PymeAtenta" href="#contacto">Escribinos por WhatsApp</a>
 </div>
 </nav>
@@ -537,31 +564,40 @@ p{margin:0}a{color:inherit}
   <div class="pgrid5">
     <article class="pcard" data-servicio="Bot de WhatsApp con IA">
       <h3>Bot de WhatsApp con IA</h3><p>Atiende 24/7, califica y agenda.</p>
-      <p class="pprice"><b data-setup="290000" data-prefix="desde ">desde $290.000</b><span>+ $120.000/mes</span></p>
+      <p class="pprice"><b data-setup="290000" data-prefix="desde ">desde $290.000</b><span>+ $120.000/mes</span><span>+ IVA</span></p>
       <div class="pbtns"><a class="btn main js-wa" data-msg="Hola, tengo un comercio y quiero consultar por el bot de WhatsApp con IA" href="#contacto">Consultar</a><a class="plink" href="#bot">Ver detalle</a></div>
     </article>
     <article class="pcard" data-servicio="CRM a medida">
       <h3>CRM a medida</h3><p>Leads repartidos y con seguimiento.</p>
-      <p class="pprice"><b data-setup="390000" data-prefix="desde ">desde $390.000</b><span>+ $160.000/mes</span></p>
+      <p class="pprice"><b data-setup="390000" data-prefix="desde ">desde $390.000</b><span>+ $160.000/mes</span><span>+ IVA</span></p>
       <div class="pbtns"><a class="btn main js-wa" data-msg="Hola, tengo un comercio y quiero consultar por el CRM" href="#contacto">Consultar</a><a class="plink" href="#crm">Ver detalle</a></div>
     </article>
     <article class="pcard" data-servicio="Página web que vende">
       <h3>Página web que vende</h3><p>Hecha para que te escriban.</p>
-      <p class="pprice"><b data-setup="250000" data-prefix="desde ">desde $250.000</b><span>+ $25.000/mes</span></p>
+      <p class="pprice"><b data-setup="250000" data-prefix="desde ">desde $250.000</b><span>+ $25.000/mes</span><span>+ IVA</span></p>
       <div class="pbtns"><a class="btn main js-wa" data-msg="Hola, tengo un comercio y quiero consultar por una página web" href="#contacto">Consultar</a><a class="plink" href="#web">Ver detalle</a></div>
     </article>
     <article class="pcard" data-servicio="Automatizaciones">
       <h3>Automatizaciones</h3><p>Lo que hoy hacés a mano, solo.</p>
-      <p class="pprice"><b data-setup="150000" data-prefix="desde ">desde $150.000</b><span>pago único</span></p>
+      <p class="pprice"><b data-setup="150000" data-prefix="desde ">desde $150.000</b><span>pago único</span><span>+ IVA</span></p>
       <div class="pbtns"><a class="btn main js-wa" data-msg="Hola, tengo un comercio y quiero consultar por una automatización" href="#contacto">Consultar</a><a class="plink" href="#automatizaciones">Ver detalle</a></div>
     </article>
     <article class="pcard star" data-servicio="Pack Máquina de ventas"><span class="pbad">Más completo</span>
       <h3>Pack Máquina de ventas</h3><p>Web, bot y CRM conectados.</p>
-      <p class="pprice"><b data-setup="790000" data-prefix="desde ">desde $790.000</b><span>+ $220.000/mes</span></p>
+      <p class="pprice"><b data-setup="790000" data-prefix="desde ">desde $790.000</b><span>+ $220.000/mes</span><span>+ IVA</span></p>
       <div class="pbtns"><a class="btn main js-wa" data-msg="Hola, tengo un comercio y quiero consultar por el Pack Máquina de ventas" href="#contacto">Consultar</a><a class="plink" href="#pack">Ver detalle</a></div>
     </article>
   </div>
   <p class="swipe">Deslizá para ver más →</p>
+  <style>
+.atxbar{margin-top:16px;display:flex;align-items:center;gap:16px;background:var(--paper);border:1px solid var(--line);border-left:5px solid #D62839;border-radius:16px;padding:16px 20px;text-decoration:none;transition:border-color .2s,transform .2s}
+.atxbar:hover{border-color:#D62839;transform:translateY(-2px)}
+.atxbar svg{width:40px;height:40px;flex:none}
+.atxtxt{flex:1;font-size:15.5px;color:var(--mute)}.atxtxt b{color:var(--ink)}
+.atxgo{flex:none;font-weight:600;color:#B3202F;white-space:nowrap}
+@media(max-width:640px){.atxbar{flex-wrap:wrap;gap:10px 12px}.atxtxt{flex-basis:calc(100% - 56px)}.atxgo{margin-left:52px}}
+</style>
+  <a class="atxbar" href="/atiendex"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="9" fill="#E63946"/><path d="M8 11.5a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v6a4 4 0 0 1-4 4h-5l-5 4v-4.4a4 4 0 0 1-2-3.6z" fill="#fff"/><circle cx="16" cy="14.5" r="4.2" fill="none" stroke="#E63946" stroke-width="1.8"/><path d="M16 12.3v2.4l1.6 1" fill="none" stroke="#E63946" stroke-width="1.8" stroke-linecap="round"/></svg><span class="atxtxt"><b>Nuevo: Atiendex, tu recepcionista 24/7.</b> Para negocios que trabajan con turnos: los da por WhatsApp, los recuerda y llena los huecos. Desde $29.900 + IVA por mes, con 14 días gratis.</span><span class="atxgo">Conocelo →</span></a>
 </div></section>
 
 <div class="ticker" role="region" aria-label="Rubros que atendemos"><div class="tk"><div class="g"><span>Inmobiliarias</span><span>Concesionarias</span><span>Clínicas y consultorios</span><span>Distribuidoras</span><span>Estudios contables</span><span>Comercios</span><span>Gimnasios</span><span>Agencias de viajes</span><span>Talleres</span><span>Institutos y escuelas</span><span>Mueblerías</span><span>Ópticas</span></div><div class="g" aria-hidden="true"><span>Inmobiliarias</span><span>Concesionarias</span><span>Clínicas y consultorios</span><span>Distribuidoras</span><span>Estudios contables</span><span>Comercios</span><span>Gimnasios</span><span>Agencias de viajes</span><span>Talleres</span><span>Institutos y escuelas</span><span>Mueblerías</span><span>Ópticas</span></div></div></div>
@@ -766,7 +802,7 @@ input[type=range]{width:100%;accent-color:#ff4f00;min-height:32px}
       <p class="num" id="lost">$0</p>
       <p class="row"><span id="lostn"></span></p>
       <div class="bar" aria-hidden="true"><i id="barfill" style="width:0"></i></div>
-      <div class="row"><span>Costo del bot: $120.000 por mes</span><span id="ratio"></span></div>
+      <div class="row"><span>Costo del bot: $120.000 + IVA por mes</span><span id="ratio"></span></div>
       <p class="out" id="outtext"></p>
       <a class="btn main" id="calcwa" href="#contacto">Mandame esta cuenta por WhatsApp</a>
     </div>
@@ -791,7 +827,7 @@ input[type=range]{width:100%;accent-color:#ff4f00;min-height:32px}
 </style>
 <section class="band" id="servicios"><div class="wrap">
   <h2>Servicios y precios</h2>
-  <p class="lead" style="margin-top:12px">Precios desde, con factura: el valor final depende de lo que necesite tu negocio y te lo pasamos cerrado antes de arrancar. Un setup único para armarlo y un abono mensual que incluye hosting, soporte y mejoras.</p>
+  <p class="lead" style="margin-top:12px">Precios desde, más IVA y con factura: el valor final depende de lo que necesite tu negocio y te lo pasamos cerrado antes de arrancar. Un setup único para armarlo y un abono mensual que incluye hosting, soporte y mejoras.</p>
   <p class="xp"><b>¿Lo necesitás ya?</b> Con la entrega express lo tenés en la mitad del tiempo, con un recargo del 40% sobre el setup. Cupos limitados por mes.</p>
   <p class="fine" id="oferta-fine" hidden></p>
   <div class="svc">
@@ -799,42 +835,42 @@ input[type=range]{width:100%;accent-color:#ff4f00;min-height:32px}
       <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M5 7h20v13H13l-6 5v-5H5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="11" cy="13.5" r="1.6" fill="#ff4f00"/><circle cx="15" cy="13.5" r="1.6" fill="#ff4f00"/><circle cx="19" cy="13.5" r="1.6" fill="#ff4f00"/></svg>
       <h3>Bot de WhatsApp con IA</h3>
       <p>Atiende las 24 horas con la información de tu negocio, responde precios y dudas, toma los datos, califica y te pasa el cliente cuando está listo. Incluye hasta 300 conversaciones por mes.</p>
-      <div class="price"><b data-setup="290000" data-prefix="desde ">desde $290.000</b><span>+ $120.000/mes</span><span>7 días</span><em>Express 72 h: +40%</em></div>
+      <div class="price"><b data-setup="290000" data-prefix="desde ">desde $290.000</b><span>+ IVA</span><span>+ $120.000/mes</span><span>7 días</span><em>Express 72 h: +40%</em></div>
       <a class="btn wa js-wa" data-msg="Hola, quiero consultar por el Bot de WhatsApp con IA para mi negocio" href="#contacto"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4.3A2.5 2.5 0 0 1 4 13.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Consultar por WhatsApp</a>
     </article>
     <article class="card" id="crm">
       <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="4" y="5" width="22" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 11h22M11 11v14" stroke="currentColor" stroke-width="2"/><rect x="14" y="15" width="8" height="3" rx="1.5" fill="#ff4f00"/></svg>
       <h3>CRM a medida</h3>
       <p>Todos los leads de Meta, tu web y WhatsApp en un lugar. Se reparten solos entre tus vendedores, con recordatorios de seguimiento y un tablero para ver todo.</p>
-      <div class="price"><b data-setup="390000" data-prefix="desde ">desde $390.000</b><span>+ $160.000/mes</span><span>15 días</span><em>Express 7 días: +40%</em></div>
+      <div class="price"><b data-setup="390000" data-prefix="desde ">desde $390.000</b><span>+ IVA</span><span>+ $160.000/mes</span><span>15 días</span><em>Express 7 días: +40%</em></div>
       <a class="btn wa js-wa" data-msg="Hola, quiero consultar por el CRM de PymeAtenta para mi negocio" href="#contacto"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4.3A2.5 2.5 0 0 1 4 13.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Consultar por WhatsApp</a>
     </article>
     <article class="card" id="web">
       <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="4" y="5" width="22" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 11h14M8 15h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="8" y="19" width="8" height="3" rx="1.5" fill="#ff4f00"/></svg>
       <h3>Página web que vende</h3>
       <p>Una página pensada para convertir: botón de WhatsApp, formulario conectado a tu CRM, píxel de Meta y dominio propio.</p>
-      <div class="price"><b data-setup="250000" data-prefix="desde ">desde $250.000</b><span>+ $25.000/mes</span><span>5 días</span><em>Express 48 h: +40%</em></div>
+      <div class="price"><b data-setup="250000" data-prefix="desde ">desde $250.000</b><span>+ IVA</span><span>+ $25.000/mes</span><span>5 días</span><em>Express 48 h: +40%</em></div>
       <a class="btn wa js-wa" data-msg="Hola, quiero consultar por una página web para mi negocio" href="#contacto"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4.3A2.5 2.5 0 0 1 4 13.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Consultar por WhatsApp</a>
     </article>
     <article class="card" id="automatizaciones">
       <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="9" cy="9" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="21" cy="21" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 9h5a3 3 0 0 1 3 3v5" fill="none" stroke="#ff4f00" stroke-width="2"/></svg>
       <h3>Automatizaciones</h3>
       <p>De planillas a tu CRM, reportes que llegan solos, avisos, integraciones entre sistemas. Lo que hoy hacés a mano, lo hace un sistema.</p>
-      <div class="price"><b data-setup="150000" data-prefix="desde ">desde $150.000</b><span>3 a 7 días</span><em>Express 48 h: +40%</em></div>
+      <div class="price"><b data-setup="150000" data-prefix="desde ">desde $150.000</b><span>+ IVA</span><span>3 a 7 días</span><em>Express 48 h: +40%</em></div>
       <a class="btn wa js-wa" data-msg="Hola, quiero consultar por una automatización para mi negocio" href="#contacto"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4.3A2.5 2.5 0 0 1 4 13.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Consultar por WhatsApp</a>
     </article>
     <article class="card" id="reactivacion">
       <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M6 15a9 9 0 1 0 3-6.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M5 5v5h5" fill="none" stroke="#ff4f00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <h3>Reactivación de clientes</h3>
       <p>Una campaña por WhatsApp a tu propia base de clientes con una oferta nueva. Las respuestas entran al CRM listas para vender.</p>
-      <div class="price"><b>desde $190.000</b><span>por campaña</span><span>5 días</span></div>
+      <div class="price"><b>desde $190.000</b><span>+ IVA</span><span>por campaña</span><span>5 días</span></div>
       <a class="btn wa js-wa" data-msg="Hola, quiero consultar por una campaña de reactivación de clientes" href="#contacto"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4.3A2.5 2.5 0 0 1 4 13.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Consultar por WhatsApp</a>
     </article>
     <article class="card" id="software">
       <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M11 9l-6 6 6 6M19 9l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 7l-4 16" stroke="#ff4f00" stroke-width="2" stroke-linecap="round"/></svg>
       <h3>Software a medida</h3>
       <p>Sistemas de gestión, portales para clientes, apps internas. Si tu negocio lo necesita y no existe, lo programamos.</p>
-      <div class="price"><b>desde $1.200.000</b><span>a cotizar</span></div>
+      <div class="price"><b>desde $1.200.000</b><span>+ IVA</span><span>a cotizar</span></div>
       <a class="btn wa js-wa" data-msg="Hola, quiero cotizar un software a medida" href="#contacto"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4.3A2.5 2.5 0 0 1 4 13.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Consultar por WhatsApp</a>
     </article>
   </div>
@@ -867,7 +903,7 @@ footer .legal{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size
   <div class="pbox">
     <p class="from">Desde</p>
     <p class="amt" data-setup="790000">$790.000</p>
-    <p class="sub">+ $220.000 por mes</p>
+    <p class="sub">+ $220.000 por mes · más IVA</p>
     <ul>
       <li>Página web con dominio y píxel de Meta</li>
       <li>Bot de WhatsApp con IA entrenado con tu negocio</li>
@@ -996,10 +1032,10 @@ footer .legal{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size
     <details><summary>Ya tengo un CRM o un sistema. ¿Lo tengo que cambiar?</summary><p>No necesariamente. Podemos mandar los leads a tu sistema actual o usar el nuestro, que viene preparado para tu rubro. Lo vemos en la auditoría y te decimos qué se puede integrar y qué no.</p></details>
     <details><summary>¿Cómo funciona la garantía de respuesta en 60 segundos?</summary><p>Si en los primeros 30 días con el bot funcionando no responde en menos de 60 segundos a por lo menos el 98% de las consultas que entran por los canales conectados, no pagás el primer abono. Se mide con el registro de tu CRM y no cuentan las caídas de WhatsApp, Meta o del servidor que te informemos.</p></details>
     <details><summary>¿Me pueden bloquear el número de WhatsApp?</summary><p>Armamos los bots sobre la API oficial de WhatsApp Business de Meta. En la auditoría te explicamos qué conviene en tu caso y qué costos de Meta aplican.</p></details>
-    <details><summary>¿Qué incluye el abono mensual?</summary><p>Hosting, soporte, mantenimiento, mejoras chicas y las conversaciones del bot de tu plan: 300 por mes en el Bot y 600 en el Pack. Si tu bot atiende más, no se corta: se suma un bloque de 200 conversaciones por $20.000 en el próximo cobro. El dominio se paga aparte, al costo.</p></details>
+    <details><summary>¿Qué incluye el abono mensual?</summary><p>Hosting, soporte, mantenimiento, mejoras chicas y las conversaciones del bot de tu plan: 300 por mes en el Bot y 600 en el Pack. Si tu bot atiende más, no se corta: se suma un bloque de 200 conversaciones por $20.000 + IVA en el próximo cobro. El dominio se paga aparte, al costo.</p></details>
     <details><summary>¿Lo pueden tener antes?</summary><p>Sí, con la entrega express: en la mitad del tiempo o menos, con un recargo del 40% sobre el setup. El plazo corre desde que nos mandás toda la información (textos, precios, accesos) y hay cupos limitados por mes.</p></details>
     <details><summary>¿Hay permanencia? ¿Qué pasa con mis datos si me voy?</summary><p>No hay permanencia mínima: te das de baja cuando quieras. Los datos son tuyos y te los exportamos completos en Excel. El setup no se devuelve porque es el trabajo de armar el sistema.</p></details>
-    <details><summary>¿Cómo se paga?</summary><p>El setup, 50% al arrancar y 50% al entregar, con tarjeta de crédito (en cuotas) o débito, Mercado Pago, Rapipago, Pago Fácil o transferencia. El abono se debita solo cada mes de tu tarjeta con Mercado Pago, o lo pagás por transferencia. Siempre con factura. Si el abono se atrasa, se suma un recargo del 5%. Los precios publicados son desde: antes de arrancar te pasamos el valor cerrado por escrito. Se ajustan cada tres meses por IPC.<span id="oferta-faq"></span></p></details>
+    <details><summary>¿Cómo se paga?</summary><p>El setup, 50% al arrancar y 50% al entregar, con tarjeta de crédito (en cuotas) o débito, Mercado Pago, Rapipago, Pago Fácil o transferencia. El abono se debita solo cada mes de tu tarjeta con Mercado Pago, o lo pagás por transferencia. Siempre con factura, y los precios publicados son más IVA. Si el abono se atrasa, se suma un recargo del 5%. Los precios publicados son desde: antes de arrancar te pasamos el valor cerrado por escrito. Se ajustan cada tres meses por IPC.<span id="oferta-faq"></span></p></details>
     <details><summary>¿Trabajan con negocios fuera de Buenos Aires?</summary><p>Sí, con todo el país. Todo se hace por videollamada y WhatsApp.</p></details>
   </div>
 </div></section>
@@ -1050,7 +1086,7 @@ footer details p{max-width:70ch;margin-top:4px}
 .mo .fab::after{content:"";position:absolute;inset:0;border-radius:inherit;animation:ring 2.6s 2.5s infinite;pointer-events:none}
 </style>
 <footer class="band"><div class="wrap">
-  <div><p>PymeAtenta · Buenos Aires, Argentina · Atendemos todo el país</p><p class="rlinks"><a href="/inmobiliarias">Inmobiliarias</a><a href="/concesionarias">Concesionarias</a><a href="/consultorios">Clínicas y consultorios</a><a href="/comercios">Comercios y tiendas</a><a href="/estudios">Estudios profesionales</a></p></div>
+  <div><p>PymeAtenta · Buenos Aires, Argentina · Atendemos todo el país</p><p class="rlinks"><a href="/inmobiliarias">Inmobiliarias</a><a href="/concesionarias">Concesionarias</a><a href="/consultorios">Clínicas y consultorios</a><a href="/comercios">Comercios y tiendas</a><a href="/estudios">Estudios profesionales</a><a href="/atiendex">Atiendex: turnos por WhatsApp</a></p></div>
   <p class="legal"><a href="/privacidad">Política de privacidad</a><a href="/terminos">Términos y condiciones</a><a href="/eliminar-datos">Eliminar mis datos</a></p>
 </div></footer>
 <a class="fab js-wa" data-msg="Hola, quiero info de PymeAtenta" href="#contacto" aria-label="Escribinos por WhatsApp">
@@ -1249,7 +1285,7 @@ footer details p{max-width:70ch;margin-top:4px}
     $('barfill').style.width = (100 - share).toFixed(1) + '%';
     $('ratio').textContent = lost > 0 ? `${(lost / CONFIG.costoBot).toLocaleString('es-AR', { maximumFractionDigits: 1 })} veces el abono` : '';
     $('outtext').textContent = lost > CONFIG.costoBot
-      ? `Recuperando solo la mitad, son ${ars(lost / 2)} por mes. El bot cuesta ${ars(CONFIG.costoBot)}.`
+      ? `Recuperando solo la mitad, son ${ars(lost / 2)} por mes. El bot cuesta ${ars(CONFIG.costoBot)} + IVA.`
       : 'Con estos números, conviene empezar por ordenar el seguimiento con un CRM. Lo vemos en la auditoría.';
     $('calcwa').href = wa(`Hola, hice la cuenta en la página: tengo ${q} consultas por mes, se enfrían ${cold}%, cierro ${close} de cada 100 y mi ticket es ${ars(ticket)}. Me estarían escapando ${ars(lost)} por mes. Quiero la auditoría de respuesta.`);
   }
