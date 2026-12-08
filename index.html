@@ -21,60 +21,229 @@
 <meta name="robots" content="index,follow,max-image-preview:large">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "ProfessionalService",
-      "@id": "https://pymeatenta.vercel.app/#negocio",
-      "name": "PymeAtenta",
-      "url": "https://pymeatenta.vercel.app/",
-      "logo": "https://pymeatenta.vercel.app/apple-touch-icon.png",
-      "image": "https://pymeatenta.vercel.app/og.png",
-      "description": "Bots de WhatsApp con IA, CRMs, páginas web y automatizaciones a medida para PyMEs de toda Argentina.",
-      "telephone": "+5491154577623",
-      "priceRange": "$$",
-      "address": { "@type": "PostalAddress", "addressLocality": "Ciudad Autónoma de Buenos Aires", "addressCountry": "AR" },
-      "areaServed": { "@type": "Country", "name": "Argentina" },
-      "contactPoint": { "@type": "ContactPoint", "telephone": "+5491154577623", "contactType": "sales", "availableLanguage": "es", "areaServed": "AR" },
-      "knowsAbout": ["Bots de WhatsApp con inteligencia artificial", "CRM para PyMEs", "Páginas web", "Automatizaciones", "Leads de Meta Ads"],
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Servicios",
-        "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Bot de WhatsApp con IA" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 290000, "priceCurrency": "ARS" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "CRM a medida" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 390000, "priceCurrency": "ARS" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Página web que vende" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 250000, "priceCurrency": "ARS" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Automatizaciones" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 150000, "priceCurrency": "ARS" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Reactivación de clientes por WhatsApp" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 190000, "priceCurrency": "ARS" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Software a medida" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 1200000, "priceCurrency": "ARS" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pack PymeAtenta: bot, CRM y web" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 790000, "priceCurrency": "ARS" } }
-        ]
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "ProfessionalService",
+   "@id": "https://pymeatenta.vercel.app/#negocio",
+   "name": "PymeAtenta",
+   "url": "https://pymeatenta.vercel.app/",
+   "logo": "https://pymeatenta.vercel.app/apple-touch-icon.png",
+   "image": "https://pymeatenta.vercel.app/og.png",
+   "description": "Bots de WhatsApp con IA, CRMs, páginas web y automatizaciones a medida para PyMEs de toda Argentina.",
+   "telephone": "+5491154577623",
+   "priceRange": "$$",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Ciudad Autónoma de Buenos Aires",
+    "addressCountry": "AR"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "Argentina"
+   },
+   "founder": {
+    "@type": "Person",
+    "name": "Luca Caorsi"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+5491154577623",
+    "contactType": "sales",
+    "availableLanguage": "es",
+    "areaServed": "AR"
+   },
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Servicios",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Bot de WhatsApp con IA"
+      },
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 290000,
+       "priceCurrency": "ARS"
       }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "CRM a medida"
+      },
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 390000,
+       "priceCurrency": "ARS"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Página web que vende"
+      },
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 250000,
+       "priceCurrency": "ARS"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Automatizaciones"
+      },
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 150000,
+       "priceCurrency": "ARS"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Reactivación de clientes por WhatsApp"
+      },
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 190000,
+       "priceCurrency": "ARS"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Software a medida"
+      },
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 1200000,
+       "priceCurrency": "ARS"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Pack PymeAtenta: bot, CRM y web"
+      },
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 790000,
+       "priceCurrency": "ARS"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://pymeatenta.vercel.app/#sitio",
+   "url": "https://pymeatenta.vercel.app/",
+   "name": "PymeAtenta",
+   "inLanguage": "es-AR",
+   "publisher": {
+    "@id": "https://pymeatenta.vercel.app/#negocio"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "No quiero que un robot hable con mis clientes.",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hoy, a las 23, con tu cliente no habla nadie. El bot habla con el nombre de tu negocio y tu información, y si el cliente quiere una persona, se la pasa con toda la conversación a la vista. No vende solo: atiende, califica y le deja el cliente listo a tu equipo."
+     }
     },
     {
-      "@type": "WebSite",
-      "@id": "https://pymeatenta.vercel.app/#sitio",
-      "url": "https://pymeatenta.vercel.app/",
-      "name": "PymeAtenta",
-      "inLanguage": "es-AR",
-      "publisher": { "@id": "https://pymeatenta.vercel.app/#negocio" }
+     "@type": "Question",
+     "name": "¿El bot va a parecer un robot?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Habla como una persona de tu equipo, con la información de tu negocio, y cuando la charla lo necesita le pasa el cliente a una persona con todo el contexto. Si le preguntan, dice que es el asistente virtual del negocio."
+     }
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        { "@type": "Question", "name": "¿El bot va a parecer un robot?", "acceptedAnswer": { "@type": "Answer", "text": "No. Habla como una persona de tu equipo, con la información de tu negocio, y cuando la charla lo necesita le pasa el cliente a una persona con todo el contexto." } },
-        { "@type": "Question", "name": "¿Qué incluye el abono mensual?", "acceptedAnswer": { "@type": "Answer", "text": "Hosting, soporte, mantenimiento, mejoras chicas y las conversaciones del bot de tu plan: 300 por mes en el Bot y 600 en el Pack. Si tu bot atiende más, no se corta: se suma un bloque de 200 conversaciones por $20.000 en el próximo cobro. El dominio se paga aparte, al costo." } },
-        { "@type": "Question", "name": "¿Lo pueden tener antes?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, con la entrega express: en la mitad del tiempo o menos, con un recargo del 40% sobre el setup. El plazo corre desde que nos mandás toda la información (textos, precios, accesos) y hay cupos limitados por mes." } },
-        { "@type": "Question", "name": "¿Hay permanencia mínima?", "acceptedAnswer": { "@type": "Answer", "text": "No. Podés darte de baja cuando quieras y te exportamos tus datos en Excel. El setup no se devuelve porque es el trabajo de armar el sistema." } },
-        { "@type": "Question", "name": "¿Cómo se paga?", "acceptedAnswer": { "@type": "Answer", "text": "El setup, 50% al arrancar y 50% al entregar, con tarjeta de crédito (en cuotas) o débito, Mercado Pago, Rapipago, Pago Fácil o transferencia. El abono se debita solo cada mes de tu tarjeta con Mercado Pago, o lo pagás por transferencia. Siempre con factura. Si el abono se atrasa, se suma un recargo del 5%. Los precios publicados son desde: antes de arrancar te pasamos el valor cerrado por escrito. Se ajustan cada tres meses por IPC." } },
-        { "@type": "Question", "name": "¿Trabajan con negocios fuera de Buenos Aires?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, con todo el país. Todo se hace por videollamada y WhatsApp." } },
-        { "@type": "Question", "name": "Ya tengo un sistema o una web, ¿lo puedo conectar?", "acceptedAnswer": { "@type": "Answer", "text": "En la mayoría de los casos sí. Lo vemos en el diagnóstico y te decimos qué se puede integrar y qué no." } }
-      ]
+     "@type": "Question",
+     "name": "Ya probé un bot y no sirvió.",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Seguro era un menú de botones que no conocía tus productos ni tu agenda. Esto es IA entrenada con tu información, que pasa la charla a una persona cuando hace falta y carga todo en tu CRM. Antes de arrancar le escribís vos y ves cómo contesta."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Ya tengo un CRM o un sistema. ¿Lo tengo que cambiar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No necesariamente. Podemos mandar los leads a tu sistema actual o usar el nuestro, que viene preparado para tu rubro. Lo vemos en la auditoría y te decimos qué se puede integrar y qué no."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo funciona la garantía de respuesta en 60 segundos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Si en los primeros 30 días con el bot funcionando no responde en menos de 60 segundos a por lo menos el 98% de las consultas que entran por los canales conectados, no pagás el primer abono. Se mide con el registro de tu CRM y no cuentan las caídas de WhatsApp, Meta o del servidor que te informemos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué incluye el abono mensual?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hosting, soporte, mantenimiento, mejoras chicas y las conversaciones del bot de tu plan: 300 por mes en el Bot y 600 en el Pack. Si tu bot atiende más, no se corta: se suma un bloque de 200 conversaciones por $20.000 en el próximo cobro. El dominio se paga aparte, al costo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Lo pueden tener antes?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, con la entrega express: en la mitad del tiempo o menos, con un recargo del 40% sobre el setup. El plazo corre desde que nos mandás toda la información (textos, precios, accesos) y hay cupos limitados por mes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Hay permanencia? ¿Qué pasa con mis datos si me voy?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No hay permanencia mínima: te das de baja cuando quieras. Los datos son tuyos y te los exportamos completos en Excel. El setup no se devuelve porque es el trabajo de armar el sistema."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo se paga?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El setup, 50% al arrancar y 50% al entregar, con tarjeta de crédito (en cuotas) o débito, Mercado Pago, Rapipago, Pago Fácil o transferencia. El abono se debita solo cada mes de tu tarjeta con Mercado Pago, o lo pagás por transferencia. Siempre con factura. Si el abono se atrasa, se suma un recargo del 5%. Los precios publicados son desde: antes de arrancar te pasamos el valor cerrado por escrito. Se ajustan cada tres meses por IPC."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Trabajan con negocios fuera de Buenos Aires?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, con todo el país. Todo se hace por videollamada y WhatsApp."
+     }
     }
-  ]
+   ]
+  }
+ ]
 }
 </script>
-<meta property="og:title" content="PymeAtenta — Software e IA para PyMEs">
+<meta property="og:site_name" content="PymeAtenta">
+<meta property="og:title" content="Bots de WhatsApp con IA, CRM y webs para PyMEs">
 <meta property="og:description" content="Que ninguna consulta se te enfríe. Bots de WhatsApp con IA, CRMs, webs y automatizaciones a medida.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_AR">
@@ -161,14 +330,15 @@ p{margin:0}a{color:inherit}
   <a class="js-wa" id="promo-cta" href="#contacto">Aprovechala</a>
 </div></div>
 <nav class="nav" aria-label="Principal"><div class="in">
-  <a class="logo" href="#inicio" aria-label="PymeAtenta, inicio">
+  <a class="logo" href="/" aria-label="PymeAtenta, inicio">
     <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M4 8a5 5 0 0 1 5-5h10a5 5 0 0 1 5 5v7a5 5 0 0 1-5 5h-7l-6 5v-5.4A5 5 0 0 1 4 15z" fill="currentColor"/><path d="M9.5 11.5l3 3 5.5-6" fill="none" stroke="#eef0f2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24.5" cy="5.5" r="4.5" fill="#ff4f00" stroke="#eef0f2" stroke-width="2"/></svg>
     PymeAtenta
   </a>
   <ul>
+    <li><a href="#rubros">Rubros</a></li>
     <li><a href="#demo">Demo</a></li>
-    <li><a href="#calculadora">Calculadora</a></li>
-    <li><a href="#servicios">Servicios y precios</a></li>
+    <li><a href="#servicios">Precios</a></li>
+    <li><a href="#auditoria">Auditoría gratis</a></li>
     <li><a href="#preguntas">Preguntas</a></li>
   </ul>
   <a class="btn main js-wa" data-msg="Hola, quiero info de PymeAtenta" href="#contacto">Escribinos</a>
@@ -231,10 +401,10 @@ p{margin:0}a{color:inherit}
   <h1><span class="w" style="--i:0">Que</span> <span class="w" style="--i:1">ninguna</span> <span class="w" style="--i:2">consulta</span> <span class="w" style="--i:3">se</span> <span class="w" style="--i:4">te</span> <span class="w hl" style="--i:5">enfríe.</span></h1>
   <p class="lead">Software e IA a medida para PyMEs de todo el país: bots de WhatsApp que atienden al instante, CRMs que ordenan a tus vendedores, webs que traen clientes y automatizaciones que te sacan trabajo de encima.</p>
   <div class="ctas">
-    <a class="btn main js-wa" data-msg="Hola, quiero un diagnóstico gratis para mi negocio" href="#contacto">Pedí tu diagnóstico gratis</a>
+    <a class="btn main js-wa" data-msg="Hola, quiero la auditoría de respuesta gratis para mi negocio" href="#auditoria">Pedí tu auditoría gratis</a>
     <a class="btn" href="#demo">Mirá cómo funciona</a>
   </div>
-  <ul class="trust"><li>Funcionando en 7 a 15 días</li><li>Precios claros, con factura</li><li>Sin permanencia mínima</li><li>Atendemos todo el país</li></ul>
+  <ul class="trust"><li>Garantía de respuesta en 60 segundos</li><li>Funcionando en 7 a 15 días</li><li>Precios claros, con factura</li><li>Sin permanencia mínima</li></ul>
 
   <div class="inst">
     <div class="phone" aria-label="Ejemplo de conversación con un bot de PymeAtenta">
@@ -268,6 +438,101 @@ p{margin:0}a{color:inherit}
 <div class="ticker" role="region" aria-label="Rubros que atendemos"><div class="tk"><div class="g"><span>Inmobiliarias</span><span>Concesionarias</span><span>Clínicas y consultorios</span><span>Distribuidoras</span><span>Estudios contables</span><span>Comercios</span><span>Gimnasios</span><span>Agencias de viajes</span><span>Talleres</span><span>Institutos y escuelas</span><span>Mueblerías</span><span>Ópticas</span></div><div class="g" aria-hidden="true"><span>Inmobiliarias</span><span>Concesionarias</span><span>Clínicas y consultorios</span><span>Distribuidoras</span><span>Estudios contables</span><span>Comercios</span><span>Gimnasios</span><span>Agencias de viajes</span><span>Talleres</span><span>Institutos y escuelas</span><span>Mueblerías</span><span>Ópticas</span></div></div></div>
 
 <style>
+.eyebrow{font-size:13.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--acc-ink)}
+.prob{background:var(--paper);border-bottom:1px solid var(--line)}
+.pgrid{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:clamp(18px,4vw,56px);align-items:center}
+.pnum{font-size:clamp(64px,10vw,132px);font-weight:600;letter-spacing:-.05em;line-height:.9;color:var(--acc);white-space:nowrap;font-variant-numeric:tabular-nums}
+.prob h2{font-size:clamp(22px,2.6vw,32px);max-width:28ch}
+.prob .lead{margin-top:12px}
+.src{margin-top:12px;font-size:13px;color:var(--mute);max-width:80ch}
+@media(max-width:760px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+.mods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.mod{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px}
+.mod .n{font-size:13px;font-weight:600;color:var(--acc-ink);font-variant-numeric:tabular-nums}
+.mod h3{font-size:19px;margin:6px 0 6px}.mod p{color:var(--mute);font-size:15.5px}
+@media(max-width:960px){.mods{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.mods{grid-template-columns:minmax(0,1fr)}}
+.real{background:var(--ink);color:#fff}
+.real .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(24px,4vw,56px);align-items:center}
+.real .eyebrow{color:#ff9a66}
+.real h2{color:#fff;margin-top:10px}
+.real .lead{color:#b9bdc4;margin-top:14px}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#2b2d32;border:1px solid #2b2d32;border-radius:20px;overflow:hidden}
+.stat{background:#15171a;padding:clamp(18px,2.4vw,28px)}
+.stat b{display:block;font-size:clamp(36px,4.6vw,56px);font-weight:600;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.stat b em{font-style:normal;color:#ff7a3d}
+.stat span{display:block;margin-top:10px;color:#b9bdc4;font-size:15px}
+.real .note{margin-top:14px;font-size:13px;color:#8d929a}
+@media(max-width:860px){.real .wrap{grid-template-columns:minmax(0,1fr)}}
+.sys{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center}
+.ticks{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}
+.ticks li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px}
+.ticks li::before{content:"";flex:none;width:22px;height:22px;margin-top:1px;border-radius:50%;background:var(--acc) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.ticks li span{color:var(--mute)}
+.mock{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 24px 48px rgba(13,14,16,.08);font-size:13px}
+.mbar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--bg)}
+.mbar i{width:10px;height:10px;border-radius:50%;background:#d3d6db}
+.mbar span{margin-left:10px;flex:1;max-width:280px;padding:4px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--mute);font-size:12.5px}
+.mbar b{margin-left:auto;font-size:12px;color:#1a8a4a;display:flex;align-items:center;gap:6px}.mbar b::before{content:"";width:7px;height:7px;border-radius:50%;background:#1fb45c}
+.mkpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:14px}
+.mkpi div{border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.mkpi small{display:block;color:var(--mute);font-size:11.5px;text-transform:uppercase;letter-spacing:.04em}
+.mkpi strong{font-size:22px;letter-spacing:-.02em}
+.mcols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:0 14px 14px}
+.mcol{background:var(--bg);border-radius:12px;padding:8px;display:grid;gap:8px;align-content:start}
+.mcol h4{margin:2px 4px;font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute);display:flex;justify-content:space-between}
+.mcard{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 10px;display:grid;gap:5px}
+.mcard b{font-size:13px;font-weight:600}
+.chip{justify-self:start;font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--bg);color:var(--mute);border:1px solid var(--line)}
+.chip.o{background:color-mix(in srgb,var(--acc) 12%,transparent);color:var(--acc-ink);border-color:transparent}
+.chip.g{background:#e3f6ea;color:#15703c;border-color:transparent}
+@media(max-width:960px){.sys{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.mkpi{grid-template-columns:repeat(2,minmax(0,1fr))}.mcols{grid-template-columns:repeat(2,minmax(0,1fr))}.mcol:nth-child(n+3){display:none}}
+.audit{background:var(--paper);border-block:1px solid var(--line)}
+.agrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.asteps{list-style:none;counter-reset:a;padding:0;margin:24px 0 26px;display:grid;gap:14px}
+.asteps li{counter-increment:a;display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;color:var(--mute)}
+.asteps li::before{content:counter(a);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:#fff;font-weight:600}
+.asteps b{color:var(--ink)}
+.rep{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:clamp(18px,2.4vw,26px)}
+.rep h3{font-size:18px;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.rep h3 span{font-size:12px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.05em}
+.rrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.rrow small{display:block;color:var(--mute);font-size:13px}
+.rrow b{white-space:nowrap;font-variant-numeric:tabular-nums}
+.rrow b.bad{color:#c2261a}.rrow b.mid{color:var(--acc-ink)}
+.rtot{display:flex;justify-content:space-between;gap:10px;padding-top:14px;font-weight:600}
+.guar{margin-top:16px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;background:var(--ink);color:#fff;border-radius:18px;padding:18px}
+.guar svg{width:44px;height:44px}
+.guar b{display:block;font-size:17px}
+.guar p{color:#c9ccd1;font-size:14.5px;margin-top:4px}
+@media(max-width:860px){.agrid{grid-template-columns:minmax(0,1fr)}}
+.team{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:clamp(40px,5vw,72px)}
+.person{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:20px}
+.pav{width:64px;height:64px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:600;font-size:22px}
+.person b{font-size:18px}.person small{display:block;color:var(--acc-ink);font-weight:600;font-size:13.5px;margin-top:2px}
+.person p{color:var(--mute);font-size:15.5px;margin-top:8px}
+.rgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:20px}
+.rcard{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none;font-weight:600;min-height:56px;transition:border-color .2s,transform .2s}
+.rcard:hover{border-color:var(--acc);transform:translateY(-2px)}
+.rcard::after{content:"→";color:var(--acc-ink)}
+.rcard[aria-current=page]{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 8%,var(--paper))}
+.also{margin-top:14px;font-size:15px;color:var(--mute)}
+@media(max-width:760px){.team{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.rgrid{grid-template-columns:minmax(0,1fr)}}
+.rlinks{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px}
+.rlinks a{text-underline-offset:3px}
+</style>
+<section class="band prob" id="problema"><div class="wrap pgrid">
+  <p class="pnum">42 h</p>
+  <div>
+    <h2>tardaron en promedio en responder una consulta web las empresas que sí respondieron.</h2>
+    <p class="lead">Las que contestaron dentro de la primera hora tuvieron casi 7 veces más chances de llegar a una charla real con el cliente que las que tardaron una hora más. Y más de 60 veces más que las que tardaron un día.</p>
+    <p class="src">Fuente: Harvard Business Review, “The Short Life of Online Sales Leads” (Oldroyd, McElheran y Elkington, 2011).</p>
+  </div>
+</div></section>
+
+<style>
 .demo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 .tabs button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);font:500 15px Geist,system-ui,sans-serif;cursor:pointer}
@@ -289,7 +554,7 @@ p{margin:0}a{color:inherit}
   <div>
     <h2>Mirá cómo atendería tu negocio</h2>
     <p class="lead" style="margin-top:14px">Elegí tu rubro y mirá una conversación completa: desde que el cliente escribe hasta que queda cargado en tu CRM.</p>
-    <div class="tabs" role="tablist" aria-label="Rubro"></div>
+    <div class="tabs" role="tablist" aria-label="Rubro" data-def="inmo"></div>
     <ul class="points">
       <li><b>Responde con tu información:</b> precios, horarios, stock, turnos.</li>
       <li><b>Califica y toma datos</b> sin que el cliente sienta un formulario.</li>
@@ -303,6 +568,25 @@ p{margin:0}a{color:inherit}
     <div id="dcrm"></div>
     <button class="replay" id="replay" type="button">Repetir conversación</button>
     <p class="sample">Conversaciones de ejemplo; los nombres y precios son ilustrativos.</p>
+  </div>
+</div></section>
+
+
+
+<section class="band real" id="caso-real"><div class="wrap">
+  <div>
+    <p class="eyebrow">Caso real · en producción hoy</p>
+    <h2>No es una demo: ya atiende miles de consultas por mes</h2>
+    <p class="lead">Programamos y mantenemos los CRMs con bot de WhatsApp de 5 concesionarias Volkswagen, Fiat y Peugeot. El mismo sistema, adaptado a tu negocio.</p>
+  </div>
+  <div>
+    <div class="stats">
+      <div class="stat"><b><em>+10.000</em></b><span>consultas por mes entre los 5 CRMs de concesionarias</span></div>
+      <div class="stat"><b>60.648</b><span>leads registrados en 2026 en un solo grupo concesionario</span></div>
+      <div class="stat"><b>2.194</b><span>ventas gestionadas en 2026 en ese mismo grupo</span></div>
+      <div class="stat"><b>+100</b><span>vendedores, supervisores y gerentes usándolo cada día</span></div>
+    </div>
+    <p class="note">Datos de los CRMs en producción a diciembre de 2026. No mostramos nombres de clientes ni de personas.</p>
   </div>
 </div></section>
 
@@ -329,9 +613,9 @@ input[type=range]{width:100%;accent-color:#ff4f00;min-height:32px}
   <p class="lead" style="margin-top:14px">Poné los números de tu negocio. La cuenta es simple: consultas que se enfrían, por las que hubieras cerrado, por tu ticket promedio.</p>
   <div class="cgrid">
     <form id="calcf" onsubmit="return false">
-      <div class="field"><label for="c1">Consultas por mes <output id="o1"></output></label><input type="range" id="c1" min="20" max="2000" step="10" value="300"></div>
+      <div class="field"><label for="c1">Consultas por mes <output id="o1"></output></label><input type="range" id="c1" min="20" max="3000" step="10" value="300"></div>
       <div class="field"><label for="c2">Se enfrían por responder tarde <output id="o2"></output></label><input type="range" id="c2" min="5" max="60" step="1" value="20"></div>
-      <div class="field"><label for="c3">De cada 100 que atendés, cerrás <output id="o3"></output></label><input type="range" id="c3" min="1" max="50" step="1" value="10"></div>
+      <div class="field"><label for="c3">De cada 100 que atendés, cerrás <output id="o3"></output></label><input type="range" id="c3" min="1" max="60" step="1" value="10"></div>
       <div class="field"><label for="c4">Ticket promedio por venta</label><input class="money" id="c4" inputmode="numeric" value="500.000" aria-label="Ticket promedio en pesos"></div>
     </form>
     <div class="res" aria-live="polite">
@@ -454,6 +738,57 @@ footer .legal{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size
   </div>
 </div></section>
 
+<section class="band" id="sistema"><div class="wrap sys">
+  <div>
+    <p class="eyebrow">Tu CRM propio</p>
+    <h2 style="margin-top:10px">Es tu sistema. No un alquiler.</h2>
+    <ul class="ticks">
+      <li><div><b>Con tu marca y tu dominio.</b> <span>Tus vendedores entran a crm.tunegocio.com.ar, no a una plataforma ajena.</span></div></li>
+      <li><div><b>Los datos son tuyos.</b> <span>Te llevás la base completa en Excel cuando quieras, sin permanencia.</span></div></li>
+      <li><div><b>Sabés de dónde vino cada cliente.</b> <span>Anuncio, campaña o canal, en la ficha de cada lead.</span></div></li>
+      <li><div><b>Hecho a medida.</b> <span>Los estados, campos y repartos que usa tu equipo, no los de un software genérico.</span></div></li>
+    </ul>
+  </div>
+  <div>
+    <div class="mock" role="img" aria-label="Pantalla de ejemplo del CRM con leads por etapa">
+      <div class="mbar"><i></i><i></i><i></i><span>crm.tunegocio.com.ar</span><b>Bot en línea</b></div>
+      <div class="mkpi"><div><small>Leads hoy</small><strong>46</strong></div><div><small>Con el bot</small><strong>16</strong></div><div><small>Agendados</small><strong>9</strong></div><div><small>Ventas del mes</small><strong>31</strong></div></div>
+      <div class="mcols">
+        <div class="mcol"><h4>Nuevo<span>3</span></h4><div class="mcard"><b>Lucía M.</b><span class="chip o">WhatsApp</span></div><div class="mcard"><b>Diego R.</b><span class="chip ">Meta Ads</span></div><div class="mcard"><b>Valeria Q.</b><span class="chip ">Web</span></div></div>
+        <div class="mcol"><h4>Calificado<span>3</span></h4><div class="mcard"><b>Paula M.</b><span class="chip ">Google</span></div><div class="mcard"><b>Juan P.</b><span class="chip ">Meta Ads</span></div><div class="mcard"><b>Iván S.</b><span class="chip o">WhatsApp</span></div></div>
+        <div class="mcol"><h4>Agendado<span>2</span></h4><div class="mcard"><b>Sofía L.</b><span class="chip o">WhatsApp</span></div><div class="mcard"><b>Martín G.</b><span class="chip ">Web</span></div></div>
+        <div class="mcol"><h4>Venta<span>1</span></h4><div class="mcard"><b>Gastón F.</b><span class="chip g">Meta Ads</span></div></div>
+      </div>
+    </div>
+    <p class="sample" style="margin-top:10px">Pantalla de ejemplo, con datos ficticios.</p>
+  </div>
+</div></section>
+
+<section class="band audit" id="auditoria"><div class="wrap agrid">
+  <div>
+    <p class="eyebrow">Gratis · sin compromiso</p>
+    <h2 style="margin-top:10px">Pedí tu auditoría de respuesta</h2>
+    <p class="lead" style="margin-top:14px">Antes de venderte nada, medimos cuánto tarda hoy tu negocio en responder y qué te está costando.</p>
+    <ol class="asteps">
+      <li><div><b>Nos das el sí.</b> Sin tu permiso no medimos nada.</div></li>
+      <li><div><b>Te escribimos 3 veces como clientes</b> durante una semana, una de ellas de noche o el fin de semana.</div></li>
+      <li><div><b>Te mandamos el resultado:</b> cuánto tardaste, qué se respondió y cuántas ventas te cuesta, con tus números.</div></li>
+      <li><div><b>Lo vemos en 20 minutos</b> por videollamada y te decimos qué conviene resolver primero.</div></li>
+    </ol>
+    <a class="btn main js-wa" data-msg="Hola, quiero la auditoría de respuesta gratis para mi negocio" href="#contacto">Quiero mi auditoría gratis</a>
+  </div>
+  <div>
+    <div class="rep">
+      <h3>Informe de respuesta <span>Ejemplo</span></h3>
+      <div class="rrow"><div>Consulta 1 · martes 11:20<small>Por WhatsApp, en horario comercial</small></div><b class="mid">3 h 40 min</b></div>
+      <div class="rrow"><div>Consulta 2 · jueves 23:10<small>De noche</small></div><b class="bad">10 h 35 min</b></div>
+      <div class="rrow"><div>Consulta 3 · sábado 16:05<small>Fin de semana</small></div><b class="bad">Sin respuesta</b></div>
+      <div class="rtot"><span>Con PymeAtenta</span><span style="color:#15703c">menos de 60 segundos</span></div>
+    </div>
+    <div class="guar"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M22 4l15 6v10c0 9.5-6.4 17.4-15 20-8.6-2.6-15-10.5-15-20V10z" fill="#ff4f00"/><path d="M15 22.5l5 5 9-10" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Garantía de respuesta en 60 segundos</b><p>Si en los primeros 30 días el bot no responde en menos de 60 segundos al 98% de las consultas, no pagás el primer abono.</p></div></div>
+  </div>
+</div></section>
+
 <style>
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:32px;border-top:2px solid var(--ink)}
 .step{padding:20px 24px 4px 0;position:relative}
@@ -469,19 +804,30 @@ footer .legal{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size
 <section class="band" id="como"><div class="wrap">
   <h2>Cómo trabajamos</h2>
   <div class="steps">
-    <div class="step"><p class="when">Día 1</p><h3>Diagnóstico gratis</h3><p>Una videollamada de 20 minutos. Vemos cómo te llegan los clientes, dónde se pierden y qué conviene resolver primero. Sin compromiso.</p></div>
+    <div class="step"><p class="when">Semana 1</p><h3>Auditoría de respuesta gratis</h3><p>Con tu permiso te escribimos como clientes, medimos cuánto tardás en responder y lo vemos juntos en una videollamada de 20 minutos. Sin compromiso.</p></div>
     <div class="step"><p class="when">Días 2 a 15</p><h3>Lo armamos</h3><p>Con el 50% arrancamos. Lo configuramos con tu información, lo probás con tu equipo y lo ajustamos hasta que funcione como querés.</p></div>
     <div class="step"><p class="when">Después</p><h3>Lo cuidamos</h3><p>El abono incluye hosting, soporte y mejoras. Sin permanencia mínima, y tus datos son tuyos: te los exportamos cuando quieras.</p></div>
   </div>
-  <div class="proof">
+  <div class="team">
     <div>
-      <h2>Sistemas funcionando hoy, no promesas</h2>
-      <p class="lead" style="margin-top:14px">Corremos CRMs y bots en producción para concesionarias Volkswagen, Fiat y Peugeot y para una empresa de medicina prepaga. Lo mismo que usan ellos, adaptado a tu negocio.</p>
-      <!-- Sumá acá testimonios reales cuando los tengas, con permiso del cliente. -->
+      <p class="eyebrow">Quiénes somos</p>
+      <h2 style="margin-top:10px">Un equipo chico, que conoce tu sistema por dentro</h2>
+      <div class="person">
+        <div class="pav" aria-hidden="true">LC</div>
+        <div><b>Luca Caorsi</b><small>Fundador · desarrollo e implementación</small><p>Programa y mantiene los CRMs y bots que hoy usan 5 concesionarias. Lo que te armamos lo hace él, y te atiende él: no un call center.</p></div>
+      </div>
     </div>
-    <div>
-      <p class="lead" style="margin-bottom:12px">Trabajamos con PyMEs de todo el país:</p>
-      <div class="rubros"><span>Inmobiliarias</span><span>Concesionarias</span><span>Clínicas y consultorios</span><span>Prepagas y seguros</span><span>Comercios</span><span>Distribuidoras</span><span>Estudios profesionales</span><span>Institutos y escuelas</span><span>Gimnasios</span><span>Turismo</span></div>
+    <div id="rubros">
+      <p class="eyebrow">Soluciones por rubro</p>
+      <h2 style="margin-top:10px">Mirá cómo funciona en tu rubro</h2>
+      <div class="rgrid">
+      <a class="rcard" href="/inmobiliarias">Inmobiliarias</a>
+      <a class="rcard" href="/concesionarias">Concesionarias</a>
+      <a class="rcard" href="/consultorios">Clínicas y consultorios</a>
+      <a class="rcard" href="/comercios">Comercios y tiendas</a>
+      <a class="rcard" href="/estudios">Estudios profesionales</a>
+      </div>
+      <p class="also">También trabajamos con distribuidoras, gimnasios, institutos, agencias de viajes, prepagas y seguros.</p>
     </div>
   </div>
 </div></section>
@@ -498,14 +844,17 @@ footer .legal{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size
 <section class="band" id="preguntas" style="padding-top:0"><div class="wrap faq">
   <h2>Preguntas frecuentes</h2>
   <div style="margin-top:20px">
-    <details><summary>¿El bot va a parecer un robot?</summary><p>No. Habla como una persona de tu equipo, con la información de tu negocio, y cuando la charla lo necesita le pasa el cliente a una persona con todo el contexto.</p></details>
-    <details><summary>¿Me pueden bloquear el número de WhatsApp?</summary><p>Armamos los bots sobre la API oficial de WhatsApp Business de Meta. En el diagnóstico te explicamos qué conviene en tu caso y qué costos de Meta aplican.</p></details>
+    <details><summary>No quiero que un robot hable con mis clientes.</summary><p>Hoy, a las 23, con tu cliente no habla nadie. El bot habla con el nombre de tu negocio y tu información, y si el cliente quiere una persona, se la pasa con toda la conversación a la vista. No vende solo: atiende, califica y le deja el cliente listo a tu equipo.</p></details>
+    <details><summary>¿El bot va a parecer un robot?</summary><p>No. Habla como una persona de tu equipo, con la información de tu negocio, y cuando la charla lo necesita le pasa el cliente a una persona con todo el contexto. Si le preguntan, dice que es el asistente virtual del negocio.</p></details>
+    <details><summary>Ya probé un bot y no sirvió.</summary><p>Seguro era un menú de botones que no conocía tus productos ni tu agenda. Esto es IA entrenada con tu información, que pasa la charla a una persona cuando hace falta y carga todo en tu CRM. Antes de arrancar le escribís vos y ves cómo contesta.</p></details>
+    <details><summary>Ya tengo un CRM o un sistema. ¿Lo tengo que cambiar?</summary><p>No necesariamente. Podemos mandar los leads a tu sistema actual o usar el nuestro, que viene preparado para tu rubro. Lo vemos en la auditoría y te decimos qué se puede integrar y qué no.</p></details>
+    <details><summary>¿Cómo funciona la garantía de respuesta en 60 segundos?</summary><p>Si en los primeros 30 días con el bot funcionando no responde en menos de 60 segundos a por lo menos el 98% de las consultas que entran por los canales conectados, no pagás el primer abono. Se mide con el registro de tu CRM y no cuentan las caídas de WhatsApp, Meta o del servidor que te informemos.</p></details>
+    <details><summary>¿Me pueden bloquear el número de WhatsApp?</summary><p>Armamos los bots sobre la API oficial de WhatsApp Business de Meta. En la auditoría te explicamos qué conviene en tu caso y qué costos de Meta aplican.</p></details>
     <details><summary>¿Qué incluye el abono mensual?</summary><p>Hosting, soporte, mantenimiento, mejoras chicas y las conversaciones del bot de tu plan: 300 por mes en el Bot y 600 en el Pack. Si tu bot atiende más, no se corta: se suma un bloque de 200 conversaciones por $20.000 en el próximo cobro. El dominio se paga aparte, al costo.</p></details>
     <details><summary>¿Lo pueden tener antes?</summary><p>Sí, con la entrega express: en la mitad del tiempo o menos, con un recargo del 40% sobre el setup. El plazo corre desde que nos mandás toda la información (textos, precios, accesos) y hay cupos limitados por mes.</p></details>
-    <details><summary>¿Hay permanencia mínima?</summary><p>No. Podés darte de baja cuando quieras y te exportamos tus datos en Excel. El setup no se devuelve porque es el trabajo de armar el sistema.</p></details>
+    <details><summary>¿Hay permanencia? ¿Qué pasa con mis datos si me voy?</summary><p>No hay permanencia mínima: te das de baja cuando quieras. Los datos son tuyos y te los exportamos completos en Excel. El setup no se devuelve porque es el trabajo de armar el sistema.</p></details>
     <details><summary>¿Cómo se paga?</summary><p>El setup, 50% al arrancar y 50% al entregar, con tarjeta de crédito (en cuotas) o débito, Mercado Pago, Rapipago, Pago Fácil o transferencia. El abono se debita solo cada mes de tu tarjeta con Mercado Pago, o lo pagás por transferencia. Siempre con factura. Si el abono se atrasa, se suma un recargo del 5%. Los precios publicados son desde: antes de arrancar te pasamos el valor cerrado por escrito. Se ajustan cada tres meses por IPC.<span id="oferta-faq"></span></p></details>
     <details><summary>¿Trabajan con negocios fuera de Buenos Aires?</summary><p>Sí, con todo el país. Todo se hace por videollamada y WhatsApp.</p></details>
-    <details><summary>Ya tengo un sistema o una web, ¿lo puedo conectar?</summary><p>En la mayoría de los casos sí. Lo vemos en el diagnóstico y te decimos qué se puede integrar y qué no.</p></details>
   </div>
 </div></section>
 
@@ -523,9 +872,9 @@ footer .legal{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size
 </style>
 <section class="band" id="contacto" style="padding-top:0"><div class="wrap contact">
   <div>
-    <h2>Pedí tu diagnóstico gratis</h2>
-    <p class="lead" style="margin-top:14px">Contanos qué hace tu negocio y qué querés resolver. Te escribimos por WhatsApp para coordinar una videollamada de 20 minutos.</p>
-    <p style="margin-top:20px">¿Preferís escribir directo? <a class="js-wa" data-msg="Hola, quiero un diagnóstico gratis" href="#contacto"><b>Abrí el chat de WhatsApp</b></a></p>
+    <h2>Pedí tu auditoría de respuesta gratis</h2>
+    <p class="lead" style="margin-top:14px">Contanos qué hace tu negocio. Te escribimos por WhatsApp, te pedimos permiso para medir y en una semana te mandamos cuánto tardás en responder y qué te está costando.</p>
+    <p style="margin-top:20px">¿Preferís escribir directo? <a class="js-wa" data-msg="Hola, quiero la auditoría de respuesta gratis" href="#contacto"><b>Abrí el chat de WhatsApp</b></a></p>
     <p class="lead" style="font-size:15px;margin-top:8px">Te respondemos por WhatsApp en horario comercial, de lunes a viernes.</p>
   </div>
   <form id="f" novalidate>
@@ -537,10 +886,10 @@ footer .legal{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size
       <label>Tu WhatsApp<input name="telefono" id="telefono" type="tel" inputmode="tel" autocomplete="tel" placeholder="Ej: 11 5555-5555" required></label>
       <label>Ciudad<input name="ciudad" id="ciudad" autocomplete="address-level2"></label>
     </div>
-    <label>Rubro<select name="rubro" id="rubro"><option>Inmobiliaria</option><option>Concesionaria o agencia</option><option>Salud</option><option>Comercio o distribuidora</option><option>Servicios profesionales</option><option>Educación</option><option>Otro</option></select></label>
+    <label>Rubro<select name="rubro" id="rubro"><option selected>Inmobiliaria</option><option>Concesionaria o agencia</option><option>Salud</option><option>Comercio o distribuidora</option><option>Servicios profesionales</option><option>Educación</option><option>Otro</option></select></label>
     <div class="hp" aria-hidden="true"><label>Tu sitio web<input name="website" id="website" tabindex="-1" autocomplete="off"></label></div>
     <label>¿Qué querés resolver?<textarea name="necesidad" id="necesidad" placeholder="Por ejemplo: respondemos tarde los WhatsApp y los vendedores no hacen seguimiento"></textarea></label>
-    <button class="btn main" type="submit">Enviar y abrir WhatsApp</button>
+    <button class="btn main" type="submit">Pedir mi auditoría</button>
     <p class="ok" id="ok" role="status"></p>
   </form>
 </div></section>
@@ -555,8 +904,8 @@ footer details p{max-width:70ch;margin-top:4px}
 .mo .fab::after{content:"";position:absolute;inset:0;border-radius:inherit;animation:ring 2.6s 2.5s infinite;pointer-events:none}
 </style>
 <footer class="band"><div class="wrap">
-  <p>PymeAtenta · Buenos Aires, Argentina · Atendemos todo el país</p>
-  <p class="legal"><a href="/privacidad.html">Política de privacidad</a><a href="/terminos.html">Términos y condiciones</a><a href="/eliminar-datos.html">Eliminar mis datos</a></p>
+  <div><p>PymeAtenta · Buenos Aires, Argentina · Atendemos todo el país</p><p class="rlinks"><a href="/inmobiliarias">Inmobiliarias</a><a href="/concesionarias">Concesionarias</a><a href="/consultorios">Clínicas y consultorios</a><a href="/comercios">Comercios y tiendas</a><a href="/estudios">Estudios profesionales</a></p></div>
+  <p class="legal"><a href="/privacidad">Política de privacidad</a><a href="/terminos">Términos y condiciones</a><a href="/eliminar-datos">Eliminar mis datos</a></p>
 </div></footer>
 <a class="fab js-wa" data-msg="Hola, quiero info de PymeAtenta" href="#contacto" aria-label="Escribinos por WhatsApp">
   <svg width="26" height="26" viewBox="0 0 30 30" aria-hidden="true"><path d="M5 7h20v13H13l-6 5v-5H5z" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/><circle cx="11" cy="13.5" r="1.6" fill="#fff"/><circle cx="15" cy="13.5" r="1.6" fill="#fff"/><circle cx="19" cy="13.5" r="1.6" fill="#fff"/></svg>
@@ -697,7 +1046,8 @@ footer details p{max-width:70ch;margin-top:4px}
       crm: ['Alta de monotributo · llamada agendada', 'Caliente'] }
   ];
   const tabs = document.querySelector('.tabs'), dm = document.getElementById('dmsgs'), dcrm = document.getElementById('dcrm');
-  let timers = [], current = DEMOS[0];
+  const DEF = DEMOS.find(d => d.id === tabs.dataset.def) || DEMOS[0];
+  let timers = [], current = DEF;
   const bubble = ([who, text, time]) => { const d = document.createElement('div'); d.className = 'm ' + who + (reduce ? '' : ' pop'); d.textContent = text; const t = document.createElement('time'); t.textContent = time; d.append(t); return d; };
   const crmBox = c => { const d = document.createElement('div'); d.className = 'crm' + (reduce ? '' : ' pop'); const b = document.createElement('b'); b.textContent = 'CRM'; const s = document.createElement('span'); s.textContent = c[0]; const g = document.createElement('span'); g.className = 'tag'; g.textContent = c[1]; d.append(b, s, g); return d; };
   function play(demo) {
@@ -722,9 +1072,9 @@ footer details p{max-width:70ch;margin-top:4px}
   }
   DEMOS.forEach(d => { const b = document.createElement('button'); b.type = 'button'; b.setAttribute('role', 'tab'); b.dataset.id = d.id; b.textContent = d.label; b.addEventListener('click', () => { play(d); dl('demo_rubro', { rubro: d.label }); }); tabs.append(b); });
   document.getElementById('replay').addEventListener('click', () => play(current));
-  const demoObs = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { play(DEMOS[0]); demoObs.disconnect(); } }, { threshold: .25 });
+  const demoObs = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { play(DEF); demoObs.disconnect(); } }, { threshold: .25 });
   demoObs.observe(document.getElementById('demo'));
-  play(DEMOS[0]);
+  play(DEF);
 
   // ===== Calculadora =====
   const $ = id => document.getElementById(id);
@@ -740,8 +1090,8 @@ footer details p{max-width:70ch;margin-top:4px}
     $('ratio').textContent = lost > 0 ? `${(lost / CONFIG.costoBot).toLocaleString('es-AR', { maximumFractionDigits: 1 })} veces el abono` : '';
     $('outtext').textContent = lost > CONFIG.costoBot
       ? `Recuperando solo la mitad, son ${ars(lost / 2)} por mes. El bot cuesta ${ars(CONFIG.costoBot)}.`
-      : 'Con estos números, conviene empezar por ordenar el seguimiento con un CRM. Lo vemos en el diagnóstico.';
-    $('calcwa').href = wa(`Hola, hice la cuenta en la página: tengo ${q} consultas por mes, se enfrían ${cold}%, cierro ${close} de cada 100 y mi ticket es ${ars(ticket)}. Me estarían escapando ${ars(lost)} por mes. Quiero un diagnóstico.`);
+      : 'Con estos números, conviene empezar por ordenar el seguimiento con un CRM. Lo vemos en la auditoría.';
+    $('calcwa').href = wa(`Hola, hice la cuenta en la página: tengo ${q} consultas por mes, se enfrían ${cold}%, cierro ${close} de cada 100 y mi ticket es ${ars(ticket)}. Me estarían escapando ${ars(lost)} por mes. Quiero la auditoría de respuesta.`);
   }
   let calcUsada = false;
   const calcUso = () => { if (!calcUsada) { calcUsada = true; dl('calculadora_uso'); } };
@@ -760,17 +1110,15 @@ footer details p{max-width:70ch;margin-top:4px}
     const falta = !nombre ? 'nombre' : !negocio ? 'negocio' : telefono.replace(/\D/g, '').length < 8 ? 'telefono' : '';
     if (falta) { ok.textContent = falta === 'telefono' ? 'Dejanos tu WhatsApp con código de área para poder escribirte.' : 'Completá tu nombre y el de tu negocio.'; ok.classList.add('show'); $(falta).focus(); return; }
     const data = { nombre, negocio, telefono, rubro: v('rubro'), ciudad: v('ciudad'), necesidad: v('necesidad'), origen: 'landing', fecha: new Date().toLocaleString('es-AR', { timeZone: 'America/Argentina/Buenos_Aires', hourCycle: 'h23' }), website: $('website').value };
-    const msg = `Hola, soy ${data.nombre} de ${data.negocio} (${data.rubro}${data.ciudad ? ', ' + data.ciudad : ''}). Quiero un diagnóstico gratis.${data.necesidad ? ' Necesito: ' + data.necesidad : ''}`;
+    const msg = `Hola, soy ${data.nombre} de ${data.negocio} (${data.rubro}${data.ciudad ? ', ' + data.ciudad : ''}). Quiero la auditoría de respuesta gratis.${data.necesidad ? ' Necesito: ' + data.necesidad : ''}`;
     Object.assign(data, ORIGEN.utm, { canal: ORIGEN.canal, referrer: ORIGEN.referrer, pagina_entrada: ORIGEN.entrada });
     track('Lead', { content_name: data.rubro });
     convWA();
     dl('generate_lead', { ubicacion: 'formulario', rubro: data.rubro, canal: ORIGEN.canal });
     if (CONFIG.webhook) { try { fetch(CONFIG.webhook, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data), keepalive: true }).catch(() => {}); } catch (err) {} }
-    const url = wa(msg);
-    const link = document.createElement('a'); link.href = url; link.target = '_blank'; link.rel = 'noopener'; link.textContent = 'tocá acá para enviarnos el mensaje';
-    ok.replaceChildren(document.createTextNode('¡Gracias! Si no se abrió WhatsApp, '), link, document.createTextNode('.'));
-    ok.classList.add('show');
-    try { window.open(url, '_blank', 'noopener'); } catch (err) {}
+    try { sessionStorage.setItem('pa_msg', msg); } catch (err) {}
+    ok.textContent = '¡Listo! Te llevamos al último paso…'; ok.classList.add('show');
+    setTimeout(() => { location.href = '/gracias'; }, 250);
   });
 
   // ===== Movimiento al hacer scroll =====
